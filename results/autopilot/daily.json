@@ -1,8 +1,8 @@
 {
   "source_script": "src/radar/autopilot/daily.py",
   "command": "python -m radar.autopilot.daily --base-url http://127.0.0.1:8080 --time-budget 3000",
-  "commit": "475ce98",
-  "created_at": "2026-12-03T02:57:30+00:00",
+  "commit": "2f284d3",
+  "created_at": "2026-12-04T04:52:25+00:00",
   "metrics": {
     "channels": {
       "value": 58,
@@ -20,47 +20,47 @@
       "denominator": null
     },
     "requests": {
-      "value": 61,
+      "value": 60,
       "n": null,
       "denominator": null
     },
     "posts_fetched": {
-      "value": 229,
+      "value": 203,
       "n": null,
       "denominator": null
     },
     "vacancy_posts": {
-      "value": 145,
+      "value": 135,
       "n": null,
       "denominator": null
     },
     "multi_vacancy": {
-      "value": 17,
+      "value": 15,
       "n": null,
       "denominator": null
     },
     "duplicates": {
-      "value": 20,
+      "value": 19,
       "n": null,
       "denominator": null
     },
     "units": {
-      "value": 108,
+      "value": 101,
       "n": null,
       "denominator": null
     },
     "extracted": {
-      "value": 102,
+      "value": 94,
       "n": null,
       "denominator": null
     },
     "valid": {
-      "value": 102,
+      "value": 93,
       "n": null,
       "denominator": null
     },
     "it": {
-      "value": 82,
+      "value": 72,
       "n": null,
       "denominator": null
     },
@@ -75,33 +75,32 @@
       "denominator": null
     },
     "skill_spellings_unseen_by_seed": {
-      "value": 6,
+      "value": 4,
       "n": null,
       "denominator": null
     },
     "seconds_collecting": {
-      "value": 193.3,
+      "value": 187.9,
       "n": null,
       "denominator": null
     },
     "seconds_extracting": {
-      "value": 386.5,
+      "value": 653.1,
       "n": null,
       "denominator": null
     },
     "seconds_total": {
-      "value": 580.0,
+      "value": 841.4,
       "n": null,
       "denominator": null
     }
   },
   "model_id": "qwen3_1p7b_r16_clean-q4_k_m",
   "aggregates": "aggregates/telegram",
-  "finished_at": "2026-12-03T02:57:30+00:00",
+  "finished_at": "2026-12-04T04:52:24+00:00",
   "failed_channels": [],
   "not_extracted": {
-    "link_stub": 5,
-    "digest": 1
+    "link_stub": 7
   },
   "weeks": [
     "2026-11-30"
