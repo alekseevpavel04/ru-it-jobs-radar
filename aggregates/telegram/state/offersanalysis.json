@@ -1,8 +1,7 @@
 {
- "last_id": 424,
+ "last_id": 425,
  "first_seen_id": 367,
  "recent": {
-  "225": "b0bcbbf858ee3459",
   "226": "3397ae5a7952989b",
   "227": "bf94db54cb8aacbe",
   "228": "a2aad34ed9318df8",
@@ -201,8 +200,9 @@
   "421": "b3049f158d68142d",
   "422": "0e45fac244ad935b",
   "423": "9fa14f4b6cbbdde5",
-  "424": "3ce20b6a7effd52c"
+  "424": "3ce20b6a7effd52c",
+  "425": "1cf05cfe8a4d4e03"
  },
- "subscribers": "6.83K",
- "updated_at": "2026-12-08T14:45:03+00:00"
+ "subscribers": "6.84K",
+ "updated_at": "2026-12-09T17:08:18+00:00"
 }
