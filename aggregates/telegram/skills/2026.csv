@@ -73355,6 +73355,31 @@ week,channel,role,grade,skill,posts
 2026-12-14,alljvmjobs,software_engineer,senior,JavaScript,1
 2026-12-14,alljvmjobs,software_engineer,senior,Python,1
 2026-12-14,alljvmjobs,software_engineer,senior,Rust,1
+2026-12-14,backend_frontend_jobs,backend,middle,Docker,1
+2026-12-14,backend_frontend_jobs,backend,middle,Express,1
+2026-12-14,backend_frontend_jobs,backend,middle,Grafana,1
+2026-12-14,backend_frontend_jobs,backend,middle,HTTP,1
+2026-12-14,backend_frontend_jobs,backend,middle,Kafka,1
+2026-12-14,backend_frontend_jobs,backend,middle,Linux,1
+2026-12-14,backend_frontend_jobs,backend,middle,NestJS,1
+2026-12-14,backend_frontend_jobs,backend,middle,Node.js,1
+2026-12-14,backend_frontend_jobs,backend,middle,OAuth,1
+2026-12-14,backend_frontend_jobs,backend,middle,Prometheus,1
+2026-12-14,backend_frontend_jobs,backend,middle,REST,1
+2026-12-14,backend_frontend_jobs,backend,middle,RabbitMQ,1
+2026-12-14,backend_frontend_jobs,backend,middle,TypeScript,1
+2026-12-14,backend_frontend_jobs,frontend,senior,CSS,1
+2026-12-14,backend_frontend_jobs,frontend,senior,DDD,1
+2026-12-14,backend_frontend_jobs,frontend,senior,Docker,1
+2026-12-14,backend_frontend_jobs,frontend,senior,Git,1
+2026-12-14,backend_frontend_jobs,frontend,senior,HTML,1
+2026-12-14,backend_frontend_jobs,frontend,senior,JavaScript,1
+2026-12-14,backend_frontend_jobs,frontend,senior,Nuxt,1
+2026-12-14,backend_frontend_jobs,frontend,senior,REST,1
+2026-12-14,backend_frontend_jobs,frontend,senior,SOLID,1
+2026-12-14,backend_frontend_jobs,frontend,senior,Vue.js,1
+2026-12-14,backend_frontend_jobs,frontend,senior,WebSocket,1
+2026-12-14,backend_frontend_jobs,frontend,senior,ООП,1
 2026-12-14,backend_frontend_jobs,manager,lead,Android,1
 2026-12-14,backend_frontend_jobs,manager,lead,JavaScript,1
 2026-12-14,backend_frontend_jobs,manager,lead,Kotlin,1
@@ -73370,6 +73395,10 @@ week,channel,role,grade,skill,posts
 2026-12-14,datajob,data_analyst,middle,ETL,1
 2026-12-14,datajob,data_analyst,middle,Power BI,1
 2026-12-14,datajob,data_analyst,middle,SQL,1
+2026-12-14,datajob,data_engineer,senior,Airflow,1
+2026-12-14,datajob,data_engineer,senior,Greenplum,1
+2026-12-14,datajob,data_engineer,senior,Python,1
+2026-12-14,datajob,data_engineer,senior,SQL,1
 2026-12-14,datajob,data_scientist,junior,A/B-тесты,1
 2026-12-14,datajob,data_scientist,junior,NumPy,1
 2026-12-14,datajob,data_scientist,junior,SQL,1
@@ -73391,6 +73420,8 @@ week,channel,role,grade,skill,posts
 2026-12-14,datajobschannel,sysadmin,middle,Python,1
 2026-12-14,datajobschannel,sysadmin,middle,Ubuntu,1
 2026-12-14,devjobs,designer,,LoRA,1
+2026-12-14,devjobs,designer,middle,Blender,1
+2026-12-14,devjobs,designer,middle,Unreal Engine,1
 2026-12-14,devjobs,manager,,Agile,1
 2026-12-14,devjobs,manager,,Kanban,1
 2026-12-14,devjobs,manager,,Less,1
@@ -73479,9 +73510,9 @@ week,channel,role,grade,skill,posts
 2026-12-14,getitrussia,backend,senior,Node.js,1
 2026-12-14,getitrussia,backend,senior,Rust,1
 2026-12-14,getitrussia,backend,senior,TypeScript,1
-2026-12-14,getitrussia,data_analyst,senior,ClickHouse,1
-2026-12-14,getitrussia,data_analyst,senior,Excel,1
-2026-12-14,getitrussia,data_analyst,senior,SQL,1
+2026-12-14,getitrussia,data_analyst,senior,ClickHouse,2
+2026-12-14,getitrussia,data_analyst,senior,Excel,2
+2026-12-14,getitrussia,data_analyst,senior,SQL,2
 2026-12-14,getitrussia,devops,senior,AWS,1
 2026-12-14,getitrussia,devops,senior,Ansible,1
 2026-12-14,getitrussia,devops,senior,Argo CD,1
@@ -73508,22 +73539,22 @@ week,channel,role,grade,skill,posts
 2026-12-14,getitrussia,ml_engineer,senior,Python,1
 2026-12-14,getitrussia,sysadmin,lead,IaC,1
 2026-12-14,getitrussia,sysadmin,lead,Keycloak,1
-2026-12-14,getitrussia,system_analyst,senior,Agile,1
-2026-12-14,getitrussia,system_analyst,senior,BPMN,1
-2026-12-14,getitrussia,system_analyst,senior,Confluence,1
-2026-12-14,getitrussia,system_analyst,senior,Figma,1
-2026-12-14,getitrussia,system_analyst,senior,JSON Schema,1
-2026-12-14,getitrussia,system_analyst,senior,Jira,1
-2026-12-14,getitrussia,system_analyst,senior,Kafka,1
-2026-12-14,getitrussia,system_analyst,senior,Kanban,1
-2026-12-14,getitrussia,system_analyst,senior,Miro,1
-2026-12-14,getitrussia,system_analyst,senior,REST,1
-2026-12-14,getitrussia,system_analyst,senior,RabbitMQ,1
-2026-12-14,getitrussia,system_analyst,senior,SDLC,1
-2026-12-14,getitrussia,system_analyst,senior,SOAP,1
-2026-12-14,getitrussia,system_analyst,senior,SQL,1
-2026-12-14,getitrussia,system_analyst,senior,UML,1
-2026-12-14,getitrussia,system_analyst,senior,XSD,1
+2026-12-14,getitrussia,system_analyst,senior,Agile,2
+2026-12-14,getitrussia,system_analyst,senior,BPMN,2
+2026-12-14,getitrussia,system_analyst,senior,Confluence,2
+2026-12-14,getitrussia,system_analyst,senior,Figma,2
+2026-12-14,getitrussia,system_analyst,senior,JSON Schema,2
+2026-12-14,getitrussia,system_analyst,senior,Jira,2
+2026-12-14,getitrussia,system_analyst,senior,Kafka,2
+2026-12-14,getitrussia,system_analyst,senior,Kanban,2
+2026-12-14,getitrussia,system_analyst,senior,Miro,2
+2026-12-14,getitrussia,system_analyst,senior,REST,2
+2026-12-14,getitrussia,system_analyst,senior,RabbitMQ,2
+2026-12-14,getitrussia,system_analyst,senior,SDLC,2
+2026-12-14,getitrussia,system_analyst,senior,SOAP,2
+2026-12-14,getitrussia,system_analyst,senior,SQL,2
+2026-12-14,getitrussia,system_analyst,senior,UML,2
+2026-12-14,getitrussia,system_analyst,senior,XSD,2
 2026-12-14,golangjobsit,backend,senior,C4 model,1
 2026-12-14,golangjobsit,backend,senior,CI/CD,1
 2026-12-14,golangjobsit,backend,senior,GitLab,1
@@ -73571,9 +73602,18 @@ week,channel,role,grade,skill,posts
 2026-12-14,infosec_work,security,,Windows,2
 2026-12-14,infosec_work,security,,macOS,2
 2026-12-14,infosec_work,security,,x86,1
+2026-12-14,infosec_work,security,senior,Linux,1
+2026-12-14,infosec_work,security,senior,Windows,1
 2026-12-14,it_interns,system_analyst,intern,ARIS,1
 2026-12-14,it_interns,system_analyst,intern,BPMN,1
+2026-12-14,it_vakansii_jobs,other_it,,.NET,1
+2026-12-14,it_vakansii_jobs,other_it,,C#,1
+2026-12-14,it_vakansii_jobs,other_it,,Node.js,1
+2026-12-14,it_vakansii_jobs,other_it,,Vue.js,1
+2026-12-14,javascript_jobs_feed,fullstack,,Claude Code,1
+2026-12-14,javascript_jobs_feed,fullstack,,Codex,1
 2026-12-14,javascript_jobs_feed,fullstack,,Next.js,1
+2026-12-14,javascript_jobs_feed,fullstack,middle,JavaScript,1
 2026-12-14,job_javadevs,backend,senior,C++,1
 2026-12-14,job_javadevs,backend,senior,Java,1
 2026-12-14,job_python,backend,senior,Celery,1
@@ -73603,6 +73643,14 @@ week,channel,role,grade,skill,posts
 2026-12-14,job_python,fullstack,senior,RAG,1
 2026-12-14,job_python,fullstack,senior,React,1
 2026-12-14,job_python,fullstack,senior,TypeScript,1
+2026-12-14,job_react,fullstack,,Claude Code,1
+2026-12-14,job_react,fullstack,,Django,1
+2026-12-14,job_react,fullstack,,GraphQL,1
+2026-12-14,job_react,fullstack,,Next.js,1
+2026-12-14,job_react,fullstack,,Python,1
+2026-12-14,job_react,fullstack,,REST,1
+2026-12-14,job_react,fullstack,,React,1
+2026-12-14,job_react,fullstack,,TypeScript,1
 2026-12-14,job_react,mobile,senior,Agile,1
 2026-12-14,job_react,mobile,senior,Android,1
 2026-12-14,job_react,mobile,senior,GitHub,1
@@ -73620,6 +73668,13 @@ week,channel,role,grade,skill,posts
 2026-12-14,jobofferinside,mobile,,C#,1
 2026-12-14,jobofferinside,mobile,,Cursor,1
 2026-12-14,jobofferinside,mobile,,Unity,1
+2026-12-14,jobofferinside,qa,,CI/CD,1
+2026-12-14,jobofferinside,qa,,GitHub Actions,1
+2026-12-14,jobofferinside,qa,,Go,1
+2026-12-14,jobofferinside,qa,,Playwright,1
+2026-12-14,jobofferinside,qa,,REST,1
+2026-12-14,jobofferinside,qa,,TypeScript,1
+2026-12-14,jobofferinside,qa,,gRPC,1
 2026-12-14,jobofferinside,qa,lead,CI/CD,1
 2026-12-14,jobofferinside,qa,lead,Cypress,1
 2026-12-14,jobofferinside,qa,lead,JavaScript,1
@@ -73631,11 +73686,21 @@ week,channel,role,grade,skill,posts
 2026-12-14,jobofferinside,software_engineer,,SQL,1
 2026-12-14,jobofferinside,software_engineer,,SQLite,1
 2026-12-14,jobofferinside,software_engineer,,Spark,1
+2026-12-14,jun_qa,security,,Pentest,1
+2026-12-14,juniors_rabota_jobs,business_analyst,intern,1С,1
+2026-12-14,juniors_rabota_jobs,business_analyst,intern,Excel,1
 2026-12-14,juniors_rabota_jobs,other_it,intern,Claude,1
 2026-12-14,juniors_rabota_jobs,other_it,intern,GPT,1
+2026-12-14,offersanalysis,business_analyst,,Git,1
+2026-12-14,offersanalysis,business_analyst,,Prompt engineering,1
+2026-12-14,offersanalysis,business_analyst,,Python,1
+2026-12-14,offersanalysis,business_analyst,,RAG,1
+2026-12-14,offersanalysis,business_analyst,,SQL,1
 2026-12-14,offersanalysis,data_analyst,intern,Excel,1
 2026-12-14,offersanalysis,data_analyst,intern,Python,1
 2026-12-14,offersanalysis,data_analyst,intern,SQL,1
+2026-12-14,offersanalysis,ml_engineer,intern,Python,1
+2026-12-14,offersanalysis,ml_engineer,intern,SQL,1
 2026-12-14,progjob,backend,,REST,1
 2026-12-14,progjob,backend,,Битрикс24,1
 2026-12-14,progjob,backend,lead,Go,1
@@ -73646,10 +73711,22 @@ week,channel,role,grade,skill,posts
 2026-12-14,progjob,backend,senior,Kafka,1
 2026-12-14,progjob,backend,senior,Kubernetes,1
 2026-12-14,progjob,backend,senior,Linux,1
+2026-12-14,progjob,backend,senior,Oracle,1
+2026-12-14,progjob,backend,senior,PostgreSQL,1
 2026-12-14,progjob,backend,senior,Python,1
 2026-12-14,progjob,backend,senior,REST,1
 2026-12-14,progjob,backend,senior,SQL,1
 2026-12-14,progjob,backend,senior,asyncio,1
+2026-12-14,progjob,business_analyst,senior,Python,1
+2026-12-14,progjob,business_analyst,senior,SQL,1
+2026-12-14,progjob,data_engineer,,Airflow,1
+2026-12-14,progjob,data_engineer,,ETL,1
+2026-12-14,progjob,data_engineer,,FastAPI,1
+2026-12-14,progjob,data_engineer,,Flask,1
+2026-12-14,progjob,data_engineer,,Grafana,1
+2026-12-14,progjob,data_engineer,,Hadoop,1
+2026-12-14,progjob,data_engineer,,Python,1
+2026-12-14,progjob,data_engineer,,SQL,1
 2026-12-14,progjob,data_engineer,middle,ETL,1
 2026-12-14,progjob,data_engineer,middle,Hadoop,1
 2026-12-14,progjob,data_engineer,middle,PostgreSQL,1
@@ -73670,11 +73747,18 @@ week,channel,role,grade,skill,posts
 2026-12-14,progjob,fullstack,senior,REST,1
 2026-12-14,progjob,fullstack,senior,React,1
 2026-12-14,progjob,fullstack,senior,Spring,1
+2026-12-14,progjob,qa,middle,Python,1
+2026-12-14,progjob,qa,middle,SQL,1
 2026-12-14,progjob,security,lead,DevSecOps,1
+2026-12-14,progjob,security,middle,Bash,1
+2026-12-14,progjob,security,middle,Elasticsearch,1
+2026-12-14,progjob,security,middle,PowerShell,1
+2026-12-14,progjob,security,middle,Python,1
 2026-12-14,progjob,security,senior,Linux,1
 2026-12-14,progjob,support,,PostgreSQL,1
 2026-12-14,progjob,support,,SQL,1
 2026-12-14,progjob,sysadmin,,PostgreSQL,1
+2026-12-14,progjob,system_analyst,,1С,1
 2026-12-14,progjob,system_analyst,,1С:ERP,1
 2026-12-14,progjob,system_analyst,,BPMN,1
 2026-12-14,progjob,system_analyst,,JSON,1
@@ -73697,7 +73781,16 @@ week,channel,role,grade,skill,posts
 2026-12-14,pydevjob,backend,,SQL,1
 2026-12-14,pydevjob,backend,,TypeScript,2
 2026-12-14,pydevjob,backend,,Vue.js,1
-2026-12-14,pythonpythonjobs,backend,,Python,1
+2026-12-14,pydevjob,backend,middle,FastAPI,1
+2026-12-14,pydevjob,backend,middle,Flask,1
+2026-12-14,pydevjob,backend,middle,Microservices,1
+2026-12-14,pydevjob,backend,middle,Pydantic,1
+2026-12-14,pydevjob,backend,middle,Python,1
+2026-12-14,pydevjob,backend,middle,SAP,1
+2026-12-14,pydevjob,backend,middle,SQL,1
+2026-12-14,pydevjob,backend,middle,SQLAlchemy,1
+2026-12-14,pydevjob,backend,middle,asyncio,1
+2026-12-14,pythonpythonjobs,backend,,Python,2
 2026-12-14,pythonpythonjobs,backend,middle,LangChain,1
 2026-12-14,pythonpythonjobs,backend,middle,Python,1
 2026-12-14,qa_testirovshchik_jobs_vakansii,qa,,Android,1
@@ -73718,6 +73811,7 @@ week,channel,role,grade,skill,posts
 2026-12-14,qa_testirovshchik_jobs_vakansii,qa,senior,ELK,1
 2026-12-14,qa_testirovshchik_jobs_vakansii,qa,senior,Git,1
 2026-12-14,qa_testirovshchik_jobs_vakansii,qa,senior,GitHub,1
+2026-12-14,qa_testirovshchik_jobs_vakansii,qa,senior,GitHub Actions,1
 2026-12-14,qa_testirovshchik_jobs_vakansii,qa,senior,GitLab,1
 2026-12-14,qa_testirovshchik_jobs_vakansii,qa,senior,GitLab CI,1
 2026-12-14,qa_testirovshchik_jobs_vakansii,qa,senior,Grafana,1
@@ -73734,7 +73828,7 @@ week,channel,role,grade,skill,posts
 2026-12-14,qa_testirovshchik_jobs_vakansii,qa,senior,MySQL,1
 2026-12-14,qa_testirovshchik_jobs_vakansii,qa,senior,OpenAPI,1
 2026-12-14,qa_testirovshchik_jobs_vakansii,qa,senior,Oracle,1
-2026-12-14,qa_testirovshchik_jobs_vakansii,qa,senior,Playwright,1
+2026-12-14,qa_testirovshchik_jobs_vakansii,qa,senior,Playwright,2
 2026-12-14,qa_testirovshchik_jobs_vakansii,qa,senior,PostgreSQL,1
 2026-12-14,qa_testirovshchik_jobs_vakansii,qa,senior,Postman,1
 2026-12-14,qa_testirovshchik_jobs_vakansii,qa,senior,Prometheus,1
@@ -73747,12 +73841,20 @@ week,channel,role,grade,skill,posts
 2026-12-14,qa_testirovshchik_jobs_vakansii,qa,senior,SoapUI,1
 2026-12-14,qa_testirovshchik_jobs_vakansii,qa,senior,Swagger,1
 2026-12-14,qa_testirovshchik_jobs_vakansii,qa,senior,TeamCity,1
-2026-12-14,qa_testirovshchik_jobs_vakansii,qa,senior,TypeScript,1
+2026-12-14,qa_testirovshchik_jobs_vakansii,qa,senior,TypeScript,2
 2026-12-14,remoteit,backend,senior,Python,1
 2026-12-14,remoteit,frontend,,React,2
+2026-12-14,runello_rus_frontend,frontend,,JavaScript,1
 2026-12-14,runello_rus_frontend,frontend,,MobX,1
+2026-12-14,runello_rus_frontend,frontend,,Python,1
 2026-12-14,runello_rus_frontend,frontend,,React,1
 2026-12-14,runello_rus_frontend,frontend,,Redux,1
+2026-12-14,runello_rus_frontend,frontend,,SQL,1
+2026-12-14,runello_rus_frontend,frontend,intern,Angular,1
+2026-12-14,runello_rus_frontend,frontend,intern,JavaScript,1
+2026-12-14,runello_rus_frontend,frontend,intern,Node.js,1
+2026-12-14,runello_rus_frontend,frontend,intern,React,1
+2026-12-14,runello_rus_frontend,frontend,intern,Vue.js,1
 2026-12-14,runello_rus_frontend,frontend,middle,Angular,1
 2026-12-14,runello_rus_frontend,frontend,middle,CSS,1
 2026-12-14,runello_rus_frontend,frontend,middle,Docker,1
@@ -73762,3 +73864,10 @@ week,channel,role,grade,skill,posts
 2026-12-14,runello_rus_frontend,frontend,middle,REST,1
 2026-12-14,runello_rus_frontend,frontend,middle,React,1
 2026-12-14,runello_rus_frontend,frontend,middle,TypeScript,2
+2026-12-14,runello_rus_frontend,fullstack,senior,AWS,1
+2026-12-14,runello_rus_frontend,fullstack,senior,Microservices,1
+2026-12-14,runello_rus_frontend,fullstack,senior,NestJS,1
+2026-12-14,runello_rus_frontend,fullstack,senior,PostgreSQL,1
+2026-12-14,runello_rus_frontend,fullstack,senior,REST,1
+2026-12-14,runello_rus_frontend,fullstack,senior,React,1
+2026-12-14,runello_rus_frontend,fullstack,senior,TypeScript,1
