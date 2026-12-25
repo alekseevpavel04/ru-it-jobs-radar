@@ -1,8 +1,8 @@
 {
   "source_script": "src/radar/autopilot/daily.py",
   "command": "python -m radar.autopilot.daily --base-url http://127.0.0.1:8080 --time-budget 3000",
-  "commit": "15b957d",
-  "created_at": "2026-12-24T10:58:20+00:00",
+  "commit": "9f2cdac",
+  "created_at": "2026-12-25T11:03:47+00:00",
   "metrics": {
     "channels": {
       "value": 58,
@@ -20,47 +20,47 @@
       "denominator": null
     },
     "requests": {
-      "value": 59,
+      "value": 58,
       "n": null,
       "denominator": null
     },
     "posts_fetched": {
-      "value": 124,
+      "value": 106,
       "n": null,
       "denominator": null
     },
     "vacancy_posts": {
-      "value": 71,
+      "value": 62,
       "n": null,
       "denominator": null
     },
     "multi_vacancy": {
-      "value": 9,
+      "value": 8,
       "n": null,
       "denominator": null
     },
     "duplicates": {
-      "value": 5,
+      "value": 3,
       "n": null,
       "denominator": null
     },
     "units": {
-      "value": 57,
+      "value": 51,
       "n": null,
       "denominator": null
     },
     "extracted": {
-      "value": 55,
+      "value": 50,
       "n": null,
       "denominator": null
     },
     "valid": {
-      "value": 55,
+      "value": 50,
       "n": null,
       "denominator": null
     },
     "it": {
-      "value": 48,
+      "value": 49,
       "n": null,
       "denominator": null
     },
@@ -75,32 +75,32 @@
       "denominator": null
     },
     "skill_spellings_unseen_by_seed": {
-      "value": 5,
+      "value": 2,
       "n": null,
       "denominator": null
     },
     "seconds_collecting": {
-      "value": 189.7,
+      "value": 186.4,
       "n": null,
       "denominator": null
     },
     "seconds_extracting": {
-      "value": 585.9,
+      "value": 392.1,
       "n": null,
       "denominator": null
     },
     "seconds_total": {
-      "value": 776.1,
+      "value": 578.9,
       "n": null,
       "denominator": null
     }
   },
   "model_id": "qwen3_1p7b_r16_clean-q4_k_m",
   "aggregates": "aggregates/telegram",
-  "finished_at": "2026-12-24T10:58:19+00:00",
+  "finished_at": "2026-12-25T11:03:46+00:00",
   "failed_channels": [],
   "not_extracted": {
-    "link_stub": 2
+    "digest": 1
   },
   "weeks": [
     "2026-12-21"
