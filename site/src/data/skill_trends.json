@@ -1,8 +1,8 @@
 {
   "source_file": "results/market/skill_trends.json",
   "source_script": "src/radar/site/skill_trends.py",
-  "commit": "fe0497f",
-  "created_at": "2026-12-26T10:37:05+00:00",
+  "commit": "72c059c",
+  "created_at": "2026-12-27T10:42:27+00:00",
   "recent_years": [
     2025,
     2026
@@ -15,7 +15,7 @@
     {
       "group": "analytics_all",
       "year": null,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
@@ -50,7 +50,7 @@
     {
       "group": "analytics_all",
       "year": 2026,
-      "posts": 2863
+      "posts": 2868
     },
     {
       "group": "analytics_junior",
@@ -80,7 +80,7 @@
     {
       "group": "analytics_middle",
       "year": null,
-      "posts": 1130
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
@@ -110,7 +110,7 @@
     {
       "group": "analytics_middle",
       "year": 2026,
-      "posts": 465
+      "posts": 467
     },
     {
       "group": "analytics_senior",
@@ -150,7 +150,7 @@
     {
       "group": "backend_all",
       "year": null,
-      "posts": 9300
+      "posts": 9304
     },
     {
       "group": "backend_all",
@@ -190,7 +190,7 @@
     {
       "group": "backend_all",
       "year": 2026,
-      "posts": 3827
+      "posts": 3831
     },
     {
       "group": "backend_junior",
@@ -225,7 +225,7 @@
     {
       "group": "backend_middle",
       "year": null,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
@@ -265,12 +265,12 @@
     {
       "group": "backend_middle",
       "year": 2026,
-      "posts": 770
+      "posts": 771
     },
     {
       "group": "backend_senior",
       "year": null,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
@@ -310,12 +310,12 @@
     {
       "group": "backend_senior",
       "year": 2026,
-      "posts": 1521
+      "posts": 1522
     },
     {
       "group": "dataeng_all",
       "year": null,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
@@ -345,7 +345,7 @@
     {
       "group": "dataeng_all",
       "year": 2026,
-      "posts": 1020
+      "posts": 1022
     },
     {
       "group": "dataeng_junior",
@@ -370,7 +370,7 @@
     {
       "group": "dataeng_senior",
       "year": null,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
@@ -390,7 +390,7 @@
     {
       "group": "dataeng_senior",
       "year": 2026,
-      "posts": 360
+      "posts": 361
     },
     {
       "group": "devops_all",
@@ -660,7 +660,7 @@
     {
       "group": "fullstack_all",
       "year": null,
-      "posts": 1575
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
@@ -700,12 +700,12 @@
     {
       "group": "fullstack_all",
       "year": 2026,
-      "posts": 699
+      "posts": 703
     },
     {
       "group": "fullstack_middle",
       "year": null,
-      "posts": 393
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
@@ -725,17 +725,17 @@
     {
       "group": "fullstack_senior",
       "year": null,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "year": 2026,
-      "posts": 310
+      "posts": 311
     },
     {
       "group": "it_all",
       "year": null,
-      "posts": 41890
+      "posts": 41916
     },
     {
       "group": "it_all",
@@ -775,12 +775,12 @@
     {
       "group": "it_all",
       "year": 2026,
-      "posts": 18841
+      "posts": 18867
     },
     {
       "group": "it_junior",
       "year": null,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
@@ -820,12 +820,12 @@
     {
       "group": "it_junior",
       "year": 2026,
-      "posts": 3461
+      "posts": 3467
     },
     {
       "group": "it_middle",
       "year": null,
-      "posts": 8448
+      "posts": 8453
     },
     {
       "group": "it_middle",
@@ -865,12 +865,12 @@
     {
       "group": "it_middle",
       "year": 2026,
-      "posts": 3525
+      "posts": 3530
     },
     {
       "group": "it_senior",
       "year": null,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
@@ -910,12 +910,12 @@
     {
       "group": "it_senior",
       "year": 2026,
-      "posts": 6198
+      "posts": 6201
     },
     {
       "group": "ml_all",
       "year": null,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
@@ -945,12 +945,12 @@
     {
       "group": "ml_all",
       "year": 2026,
-      "posts": 1793
+      "posts": 1794
     },
     {
       "group": "ml_junior",
       "year": null,
-      "posts": 496
+      "posts": 497
     },
     {
       "group": "ml_middle",
@@ -1095,7 +1095,7 @@
     {
       "group": "qa_all",
       "year": null,
-      "posts": 5884
+      "posts": 5893
     },
     {
       "group": "qa_all",
@@ -1135,12 +1135,12 @@
     {
       "group": "qa_all",
       "year": 2026,
-      "posts": 2808
+      "posts": 2817
     },
     {
       "group": "qa_junior",
       "year": null,
-      "posts": 1518
+      "posts": 1523
     },
     {
       "group": "qa_junior",
@@ -1160,7 +1160,7 @@
     {
       "group": "qa_junior",
       "year": 2026,
-      "posts": 757
+      "posts": 762
     },
     {
       "group": "qa_middle",
@@ -1279,280 +1279,280 @@
       "skill": "1С",
       "year": null,
       "posts_mentioning": 302,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "1С:ERP",
       "year": null,
       "posts_mentioning": 115,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "A/B-тесты",
       "year": null,
       "posts_mentioning": 203,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "Agile",
       "year": null,
       "posts_mentioning": 124,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "Airflow",
       "year": null,
-      "posts_mentioning": 145,
-      "posts": 5833
+      "posts_mentioning": 146,
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "BPMN",
       "year": null,
       "posts_mentioning": 441,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "ClickHouse",
       "year": null,
-      "posts_mentioning": 255,
-      "posts": 5833
+      "posts_mentioning": 256,
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "Confluence",
       "year": null,
       "posts_mentioning": 174,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "DataLens",
       "year": null,
       "posts_mentioning": 62,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "Docker",
       "year": null,
       "posts_mentioning": 33,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "ELT",
       "year": null,
       "posts_mentioning": 37,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "ERD",
       "year": null,
       "posts_mentioning": 63,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "ETL",
       "year": null,
-      "posts_mentioning": 181,
-      "posts": 5833
+      "posts_mentioning": 183,
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "Excel",
       "year": null,
-      "posts_mentioning": 593,
-      "posts": 5833
+      "posts_mentioning": 594,
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "Git",
       "year": null,
-      "posts_mentioning": 109,
-      "posts": 5833
+      "posts_mentioning": 110,
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "Grafana",
       "year": null,
       "posts_mentioning": 42,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "Greenplum",
       "year": null,
       "posts_mentioning": 88,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "JSON",
       "year": null,
       "posts_mentioning": 170,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "Jira",
       "year": null,
       "posts_mentioning": 191,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "Kafka",
       "year": null,
-      "posts_mentioning": 176,
-      "posts": 5833
+      "posts_mentioning": 177,
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "Looker",
       "year": null,
       "posts_mentioning": 107,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "Metabase",
       "year": null,
       "posts_mentioning": 56,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "NumPy",
       "year": null,
-      "posts_mentioning": 129,
-      "posts": 5833
+      "posts_mentioning": 130,
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "Oracle",
       "year": null,
-      "posts_mentioning": 86,
-      "posts": 5833
+      "posts_mentioning": 87,
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "PostgreSQL",
       "year": null,
-      "posts_mentioning": 238,
-      "posts": 5833
+      "posts_mentioning": 240,
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "Power BI",
       "year": null,
       "posts_mentioning": 448,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "Python",
       "year": null,
-      "posts_mentioning": 960,
-      "posts": 5833
+      "posts_mentioning": 963,
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "REST",
       "year": null,
-      "posts_mentioning": 342,
-      "posts": 5833
+      "posts_mentioning": 343,
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "RabbitMQ",
       "year": null,
       "posts_mentioning": 78,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "SOAP",
       "year": null,
       "posts_mentioning": 143,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "SQL",
       "year": null,
-      "posts_mentioning": 1783,
-      "posts": 5833
+      "posts_mentioning": 1787,
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "Scrum",
       "year": null,
       "posts_mentioning": 83,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "Spark",
       "year": null,
       "posts_mentioning": 62,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "Superset",
       "year": null,
-      "posts_mentioning": 100,
-      "posts": 5833
+      "posts_mentioning": 101,
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "Swagger",
       "year": null,
       "posts_mentioning": 46,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "Tableau",
       "year": null,
       "posts_mentioning": 407,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "UML",
       "year": null,
       "posts_mentioning": 359,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "XML",
       "year": null,
       "posts_mentioning": 121,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "dbt",
       "year": null,
       "posts_mentioning": 58,
-      "posts": 5833
+      "posts": 5838
     },
     {
       "group": "analytics_all",
       "skill": "pandas",
       "year": null,
-      "posts_mentioning": 209,
-      "posts": 5833
+      "posts_mentioning": 211,
+      "posts": 5838
     },
     {
       "group": "analytics_junior",
@@ -1706,182 +1706,182 @@
       "skill": "1С",
       "year": null,
       "posts_mentioning": 90,
-      "posts": 1130
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "1С:ERP",
       "year": null,
       "posts_mentioning": 31,
-      "posts": 1130
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "A/B-тесты",
       "year": null,
       "posts_mentioning": 31,
-      "posts": 1130
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "Airflow",
       "year": null,
-      "posts_mentioning": 25,
-      "posts": 1130
+      "posts_mentioning": 26,
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "BPMN",
       "year": null,
       "posts_mentioning": 82,
-      "posts": 1130
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "ClickHouse",
       "year": null,
       "posts_mentioning": 41,
-      "posts": 1130
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "Confluence",
       "year": null,
       "posts_mentioning": 31,
-      "posts": 1130
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "ETL",
       "year": null,
-      "posts_mentioning": 35,
-      "posts": 1130
+      "posts_mentioning": 36,
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "Excel",
       "year": null,
-      "posts_mentioning": 25,
-      "posts": 1130
+      "posts_mentioning": 26,
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "Greenplum",
       "year": null,
       "posts_mentioning": 24,
-      "posts": 1130
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "JSON",
       "year": null,
       "posts_mentioning": 30,
-      "posts": 1130
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "Jira",
       "year": null,
       "posts_mentioning": 35,
-      "posts": 1130
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "Kafka",
       "year": null,
       "posts_mentioning": 32,
-      "posts": 1130
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "NumPy",
       "year": null,
-      "posts_mentioning": 20,
-      "posts": 1130
+      "posts_mentioning": 21,
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "Oracle",
       "year": null,
-      "posts_mentioning": 25,
-      "posts": 1130
+      "posts_mentioning": 26,
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "PostgreSQL",
       "year": null,
-      "posts_mentioning": 40,
-      "posts": 1130
+      "posts_mentioning": 41,
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "Power BI",
       "year": null,
       "posts_mentioning": 63,
-      "posts": 1130
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "Python",
       "year": null,
-      "posts_mentioning": 132,
-      "posts": 1130
+      "posts_mentioning": 134,
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "REST",
       "year": null,
-      "posts_mentioning": 80,
-      "posts": 1130
+      "posts_mentioning": 81,
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "SOAP",
       "year": null,
       "posts_mentioning": 29,
-      "posts": 1130
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "SQL",
       "year": null,
-      "posts_mentioning": 290,
-      "posts": 1130
+      "posts_mentioning": 292,
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "Scrum",
       "year": null,
       "posts_mentioning": 21,
-      "posts": 1130
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "Tableau",
       "year": null,
       "posts_mentioning": 51,
-      "posts": 1130
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "UML",
       "year": null,
       "posts_mentioning": 73,
-      "posts": 1130
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "XML",
       "year": null,
       "posts_mentioning": 27,
-      "posts": 1130
+      "posts": 1132
     },
     {
       "group": "analytics_middle",
       "skill": "pandas",
       "year": null,
-      "posts_mentioning": 29,
-      "posts": 1130
+      "posts_mentioning": 30,
+      "posts": 1132
     },
     {
       "group": "analytics_senior",
@@ -2161,280 +2161,280 @@
       "skill": ".NET",
       "year": null,
       "posts_mentioning": 665,
-      "posts": 9300
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "C#",
       "year": null,
       "posts_mentioning": 666,
-      "posts": 9300
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "CI/CD",
       "year": null,
-      "posts_mentioning": 1457,
-      "posts": 9300
+      "posts_mentioning": 1458,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "ClickHouse",
       "year": null,
       "posts_mentioning": 612,
-      "posts": 9300
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "DevOps",
       "year": null,
-      "posts_mentioning": 501,
-      "posts": 9300
+      "posts_mentioning": 502,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "Django",
       "year": null,
       "posts_mentioning": 805,
-      "posts": 9300
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "Docker",
       "year": null,
-      "posts_mentioning": 2625,
-      "posts": 9300
+      "posts_mentioning": 2627,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "FastAPI",
       "year": null,
       "posts_mentioning": 1138,
-      "posts": 9300
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "Git",
       "year": null,
-      "posts_mentioning": 1795,
-      "posts": 9300
+      "posts_mentioning": 1796,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "GitLab",
       "year": null,
       "posts_mentioning": 406,
-      "posts": 9300
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "GitLab CI",
       "year": null,
-      "posts_mentioning": 360,
-      "posts": 9300
+      "posts_mentioning": 361,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "Go",
       "year": null,
-      "posts_mentioning": 1758,
-      "posts": 9300
+      "posts_mentioning": 1759,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "Grafana",
       "year": null,
       "posts_mentioning": 459,
-      "posts": 9300
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "HTTP",
       "year": null,
-      "posts_mentioning": 540,
-      "posts": 9300
+      "posts_mentioning": 541,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "JWT",
       "year": null,
-      "posts_mentioning": 95,
-      "posts": 9300
+      "posts_mentioning": 96,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "Java",
       "year": null,
-      "posts_mentioning": 2584,
-      "posts": 9300
+      "posts_mentioning": 2585,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "Kafka",
       "year": null,
-      "posts_mentioning": 1982,
-      "posts": 9300
+      "posts_mentioning": 1983,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "Kotlin",
       "year": null,
       "posts_mentioning": 544,
-      "posts": 9300
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "Kubernetes",
       "year": null,
-      "posts_mentioning": 1812,
-      "posts": 9300
+      "posts_mentioning": 1814,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "Linux",
       "year": null,
-      "posts_mentioning": 1140,
-      "posts": 9300
+      "posts_mentioning": 1141,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "Microservices",
       "year": null,
-      "posts_mentioning": 1723,
-      "posts": 9300
+      "posts_mentioning": 1724,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "MongoDB",
       "year": null,
       "posts_mentioning": 610,
-      "posts": 9300
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "MySQL",
       "year": null,
-      "posts_mentioning": 762,
-      "posts": 9300
+      "posts_mentioning": 763,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "OAuth",
       "year": null,
       "posts_mentioning": 130,
-      "posts": 9300
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "Observability",
       "year": null,
       "posts_mentioning": 119,
-      "posts": 9300
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "PHP",
       "year": null,
-      "posts_mentioning": 753,
-      "posts": 9300
+      "posts_mentioning": 754,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "PostgreSQL",
       "year": null,
-      "posts_mentioning": 3526,
-      "posts": 9300
+      "posts_mentioning": 3527,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "Prometheus",
       "year": null,
       "posts_mentioning": 453,
-      "posts": 9300
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "Python",
       "year": null,
-      "posts_mentioning": 3572,
-      "posts": 9300
+      "posts_mentioning": 3574,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "REST",
       "year": null,
-      "posts_mentioning": 1723,
-      "posts": 9300
+      "posts_mentioning": 1724,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "RabbitMQ",
       "year": null,
-      "posts_mentioning": 1193,
-      "posts": 9300
+      "posts_mentioning": 1194,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "Redis",
       "year": null,
-      "posts_mentioning": 1480,
-      "posts": 9300
+      "posts_mentioning": 1481,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "SOLID",
       "year": null,
-      "posts_mentioning": 530,
-      "posts": 9300
+      "posts_mentioning": 532,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "SQL",
       "year": null,
-      "posts_mentioning": 1974,
-      "posts": 9300
+      "posts_mentioning": 1976,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "SQLAlchemy",
       "year": null,
       "posts_mentioning": 348,
-      "posts": 9300
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "Spring",
       "year": null,
-      "posts_mentioning": 994,
-      "posts": 9300
+      "posts_mentioning": 995,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "Spring Boot",
       "year": null,
-      "posts_mentioning": 743,
-      "posts": 9300
+      "posts_mentioning": 744,
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "gRPC",
       "year": null,
       "posts_mentioning": 633,
-      "posts": 9300
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "pytest",
       "year": null,
       "posts_mentioning": 287,
-      "posts": 9300
+      "posts": 9304
     },
     {
       "group": "backend_all",
       "skill": "ООП",
       "year": null,
-      "posts_mentioning": 892,
-      "posts": 9300
+      "posts_mentioning": 893,
+      "posts": 9304
     },
     {
       "group": "backend_junior",
@@ -2721,840 +2721,840 @@
       "skill": ".NET",
       "year": null,
       "posts_mentioning": 152,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "ASP.NET",
       "year": null,
       "posts_mentioning": 60,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "ActiveMQ Artemis",
       "year": null,
       "posts_mentioning": 44,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "C#",
       "year": null,
       "posts_mentioning": 158,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "CI/CD",
       "year": null,
-      "posts_mentioning": 346,
-      "posts": 2045
+      "posts_mentioning": 347,
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "ClickHouse",
       "year": null,
       "posts_mentioning": 144,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "Django",
       "year": null,
       "posts_mentioning": 179,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "Docker",
       "year": null,
-      "posts_mentioning": 678,
-      "posts": 2045
+      "posts_mentioning": 679,
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "FastAPI",
       "year": null,
       "posts_mentioning": 254,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "Git",
       "year": null,
-      "posts_mentioning": 416,
-      "posts": 2045
+      "posts_mentioning": 417,
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "GitLab",
       "year": null,
       "posts_mentioning": 107,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "GitLab CI",
       "year": null,
-      "posts_mentioning": 69,
-      "posts": 2045
+      "posts_mentioning": 70,
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "Go",
       "year": null,
       "posts_mentioning": 329,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "Grafana",
       "year": null,
       "posts_mentioning": 121,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "Java",
       "year": null,
-      "posts_mentioning": 572,
-      "posts": 2045
+      "posts_mentioning": 573,
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "Kafka",
       "year": null,
-      "posts_mentioning": 535,
-      "posts": 2045
+      "posts_mentioning": 536,
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "Kotlin",
       "year": null,
       "posts_mentioning": 134,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "Kubernetes",
       "year": null,
       "posts_mentioning": 464,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "Linux",
       "year": null,
-      "posts_mentioning": 233,
-      "posts": 2045
+      "posts_mentioning": 234,
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "Microservices",
       "year": null,
       "posts_mentioning": 379,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "MongoDB",
       "year": null,
       "posts_mentioning": 131,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "MySQL",
       "year": null,
       "posts_mentioning": 261,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "OAuth",
       "year": null,
       "posts_mentioning": 36,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "OpenShift",
       "year": null,
       "posts_mentioning": 79,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "PHP",
       "year": null,
       "posts_mentioning": 252,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "PostgreSQL",
       "year": null,
-      "posts_mentioning": 882,
-      "posts": 2045
+      "posts_mentioning": 883,
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "Prometheus",
       "year": null,
       "posts_mentioning": 113,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "Python",
       "year": null,
       "posts_mentioning": 695,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "Quarkus",
       "year": null,
       "posts_mentioning": 54,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "RAG",
       "year": null,
       "posts_mentioning": 26,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "REST",
       "year": null,
-      "posts_mentioning": 393,
-      "posts": 2045
+      "posts_mentioning": 394,
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "RabbitMQ",
       "year": null,
-      "posts_mentioning": 372,
-      "posts": 2045
+      "posts_mentioning": 373,
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "Redis",
       "year": null,
-      "posts_mentioning": 364,
-      "posts": 2045
+      "posts_mentioning": 365,
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "SOLID",
       "year": null,
-      "posts_mentioning": 131,
-      "posts": 2045
+      "posts_mentioning": 132,
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "SQL",
       "year": null,
-      "posts_mentioning": 464,
-      "posts": 2045
+      "posts_mentioning": 465,
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "SQLAlchemy",
       "year": null,
       "posts_mentioning": 79,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "Spring",
       "year": null,
-      "posts_mentioning": 223,
-      "posts": 2045
+      "posts_mentioning": 224,
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "Spring Boot",
       "year": null,
-      "posts_mentioning": 198,
-      "posts": 2045
+      "posts_mentioning": 199,
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "gRPC",
       "year": null,
       "posts_mentioning": 124,
-      "posts": 2045
+      "posts": 2046
     },
     {
       "group": "backend_middle",
       "skill": "ООП",
       "year": null,
-      "posts_mentioning": 183,
-      "posts": 2045
+      "posts_mentioning": 184,
+      "posts": 2046
     },
     {
       "group": "backend_senior",
       "skill": ".NET",
       "year": null,
       "posts_mentioning": 309,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "C#",
       "year": null,
       "posts_mentioning": 263,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "CI/CD",
       "year": null,
       "posts_mentioning": 565,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "ClickHouse",
       "year": null,
       "posts_mentioning": 252,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "Design patterns",
       "year": null,
-      "posts_mentioning": 196,
-      "posts": 3388
+      "posts_mentioning": 197,
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "Django",
       "year": null,
       "posts_mentioning": 260,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "Docker",
       "year": null,
-      "posts_mentioning": 901,
-      "posts": 3388
+      "posts_mentioning": 902,
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "ELK",
       "year": null,
       "posts_mentioning": 67,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "FastAPI",
       "year": null,
       "posts_mentioning": 349,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "Git",
       "year": null,
       "posts_mentioning": 446,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "GitHub Actions",
       "year": null,
       "posts_mentioning": 51,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "GitLab",
       "year": null,
       "posts_mentioning": 182,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "GitLab CI",
       "year": null,
       "posts_mentioning": 132,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "Go",
       "year": null,
-      "posts_mentioning": 801,
-      "posts": 3388
+      "posts_mentioning": 802,
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "Grafana",
       "year": null,
       "posts_mentioning": 184,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "Java",
       "year": null,
       "posts_mentioning": 915,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "Kafka",
       "year": null,
       "posts_mentioning": 869,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "Kubernetes",
       "year": null,
-      "posts_mentioning": 800,
-      "posts": 3388
+      "posts_mentioning": 801,
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "Linux",
       "year": null,
       "posts_mentioning": 417,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "Microservices",
       "year": null,
-      "posts_mentioning": 728,
-      "posts": 3388
+      "posts_mentioning": 729,
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "MongoDB",
       "year": null,
       "posts_mentioning": 262,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "MySQL",
       "year": null,
-      "posts_mentioning": 227,
-      "posts": 3388
+      "posts_mentioning": 228,
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "NATS",
       "year": null,
       "posts_mentioning": 75,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "Node.js",
       "year": null,
       "posts_mentioning": 197,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "OAuth",
       "year": null,
       "posts_mentioning": 55,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "Observability",
       "year": null,
       "posts_mentioning": 53,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "PHP",
       "year": null,
-      "posts_mentioning": 240,
-      "posts": 3388
+      "posts_mentioning": 241,
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "PostgreSQL",
       "year": null,
       "posts_mentioning": 1289,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "Prometheus",
       "year": null,
       "posts_mentioning": 180,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "Python",
       "year": null,
       "posts_mentioning": 1110,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "REST",
       "year": null,
       "posts_mentioning": 560,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "RabbitMQ",
       "year": null,
       "posts_mentioning": 459,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "Redis",
       "year": null,
       "posts_mentioning": 606,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "SOLID",
       "year": null,
-      "posts_mentioning": 208,
-      "posts": 3388
+      "posts_mentioning": 209,
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "SQL",
       "year": null,
-      "posts_mentioning": 569,
-      "posts": 3388
+      "posts_mentioning": 570,
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "Spring",
       "year": null,
       "posts_mentioning": 298,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "Spring Boot",
       "year": null,
       "posts_mentioning": 282,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "Symfony",
       "year": null,
-      "posts_mentioning": 57,
-      "posts": 3388
+      "posts_mentioning": 58,
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "gRPC",
       "year": null,
       "posts_mentioning": 287,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "backend_senior",
       "skill": "ООП",
       "year": null,
       "posts_mentioning": 234,
-      "posts": 3388
+      "posts": 3389
     },
     {
       "group": "dataeng_all",
       "skill": "AWS",
       "year": null,
       "posts_mentioning": 148,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Airflow",
       "year": null,
       "posts_mentioning": 752,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "CI/CD",
       "year": null,
-      "posts_mentioning": 245,
-      "posts": 2145
+      "posts_mentioning": 246,
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "ClickHouse",
       "year": null,
       "posts_mentioning": 547,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Data Vault",
       "year": null,
       "posts_mentioning": 67,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "DataLens",
       "year": null,
       "posts_mentioning": 28,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Docker",
       "year": null,
       "posts_mentioning": 221,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "ELT",
       "year": null,
       "posts_mentioning": 354,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "ETL",
       "year": null,
       "posts_mentioning": 778,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Flink",
       "year": null,
-      "posts_mentioning": 99,
-      "posts": 2145
+      "posts_mentioning": 100,
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Git",
       "year": null,
-      "posts_mentioning": 287,
-      "posts": 2145
+      "posts_mentioning": 288,
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Greenplum",
       "year": null,
       "posts_mentioning": 276,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Groovy",
       "year": null,
       "posts_mentioning": 20,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "HDFS",
       "year": null,
       "posts_mentioning": 138,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Hadoop",
       "year": null,
       "posts_mentioning": 411,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Hive",
       "year": null,
       "posts_mentioning": 197,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Iceberg",
       "year": null,
       "posts_mentioning": 119,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Java",
       "year": null,
       "posts_mentioning": 167,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Kafka",
       "year": null,
-      "posts_mentioning": 424,
-      "posts": 2145
+      "posts_mentioning": 425,
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Kubernetes",
       "year": null,
-      "posts_mentioning": 187,
-      "posts": 2145
+      "posts_mentioning": 188,
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Linux",
       "year": null,
       "posts_mentioning": 128,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Looker",
       "year": null,
       "posts_mentioning": 24,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "MS SQL Server",
       "year": null,
       "posts_mentioning": 133,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Observability",
       "year": null,
       "posts_mentioning": 29,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Oracle",
       "year": null,
       "posts_mentioning": 171,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "PostgreSQL",
       "year": null,
       "posts_mentioning": 453,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Power BI",
       "year": null,
       "posts_mentioning": 113,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "PySpark",
       "year": null,
       "posts_mentioning": 196,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Python",
       "year": null,
       "posts_mentioning": 1131,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "REST",
       "year": null,
       "posts_mentioning": 89,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "S3",
       "year": null,
       "posts_mentioning": 235,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "SQL",
       "year": null,
-      "posts_mentioning": 1173,
-      "posts": 2145
+      "posts_mentioning": 1174,
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Scala",
       "year": null,
       "posts_mentioning": 159,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Snowflake",
       "year": null,
-      "posts_mentioning": 83,
-      "posts": 2145
+      "posts_mentioning": 84,
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Spark",
       "year": null,
-      "posts_mentioning": 614,
-      "posts": 2145
+      "posts_mentioning": 615,
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Superset",
       "year": null,
       "posts_mentioning": 62,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Tableau",
       "year": null,
       "posts_mentioning": 93,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "Trino",
       "year": null,
       "posts_mentioning": 139,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "dbt",
       "year": null,
-      "posts_mentioning": 254,
-      "posts": 2145
+      "posts_mentioning": 255,
+      "posts": 2147
     },
     {
       "group": "dataeng_all",
       "skill": "pandas",
       "year": null,
       "posts_mentioning": 131,
-      "posts": 2145
+      "posts": 2147
     },
     {
       "group": "dataeng_junior",
@@ -3862,210 +3862,210 @@
       "skill": "AWS",
       "year": null,
       "posts_mentioning": 66,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "Airflow",
       "year": null,
       "posts_mentioning": 249,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "CI/CD",
       "year": null,
       "posts_mentioning": 108,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "ClickHouse",
       "year": null,
       "posts_mentioning": 177,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "DevOps",
       "year": null,
       "posts_mentioning": 36,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "Docker",
       "year": null,
       "posts_mentioning": 80,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "ELT",
       "year": null,
       "posts_mentioning": 107,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "ETL",
       "year": null,
       "posts_mentioning": 225,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "Git",
       "year": null,
       "posts_mentioning": 81,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "Greenplum",
       "year": null,
       "posts_mentioning": 74,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "HDFS",
       "year": null,
       "posts_mentioning": 43,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "Hadoop",
       "year": null,
       "posts_mentioning": 146,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "Hive",
       "year": null,
       "posts_mentioning": 52,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "Iceberg",
       "year": null,
       "posts_mentioning": 45,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "Java",
       "year": null,
       "posts_mentioning": 61,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "Kafka",
       "year": null,
-      "posts_mentioning": 154,
-      "posts": 699
+      "posts_mentioning": 155,
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "Kubernetes",
       "year": null,
-      "posts_mentioning": 80,
-      "posts": 699
+      "posts_mentioning": 81,
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "Oracle",
       "year": null,
       "posts_mentioning": 48,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "PostgreSQL",
       "year": null,
       "posts_mentioning": 127,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "Power BI",
       "year": null,
       "posts_mentioning": 44,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "PySpark",
       "year": null,
       "posts_mentioning": 39,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "Python",
       "year": null,
       "posts_mentioning": 361,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "S3",
       "year": null,
       "posts_mentioning": 88,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "SQL",
       "year": null,
       "posts_mentioning": 353,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "Scala",
       "year": null,
       "posts_mentioning": 64,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "Snowflake",
       "year": null,
       "posts_mentioning": 39,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "Spark",
       "year": null,
-      "posts_mentioning": 225,
-      "posts": 699
+      "posts_mentioning": 226,
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "Tableau",
       "year": null,
       "posts_mentioning": 47,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "Trino",
       "year": null,
       "posts_mentioning": 45,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "dataeng_senior",
       "skill": "dbt",
       "year": null,
       "posts_mentioning": 97,
-      "posts": 699
+      "posts": 700
     },
     {
       "group": "devops_all",
@@ -5878,2275 +5878,2275 @@
       "skill": ".NET",
       "year": null,
       "posts_mentioning": 134,
-      "posts": 1575
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "Angular",
       "year": null,
       "posts_mentioning": 122,
-      "posts": 1575
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "C#",
       "year": null,
       "posts_mentioning": 116,
-      "posts": 1575
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "CI/CD",
       "year": null,
       "posts_mentioning": 200,
-      "posts": 1575
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "CSS",
       "year": null,
-      "posts_mentioning": 177,
-      "posts": 1575
+      "posts_mentioning": 178,
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "Claude Code",
       "year": null,
       "posts_mentioning": 30,
-      "posts": 1575
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "DevOps",
       "year": null,
       "posts_mentioning": 50,
-      "posts": 1575
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "Django",
       "year": null,
       "posts_mentioning": 81,
-      "posts": 1575
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "Docker",
       "year": null,
-      "posts_mentioning": 294,
-      "posts": 1575
+      "posts_mentioning": 295,
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "FastAPI",
       "year": null,
       "posts_mentioning": 86,
-      "posts": 1575
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "Git",
       "year": null,
-      "posts_mentioning": 231,
-      "posts": 1575
+      "posts_mentioning": 233,
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "GitLab",
       "year": null,
       "posts_mentioning": 49,
-      "posts": 1575
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "GitLab CI",
       "year": null,
       "posts_mentioning": 25,
-      "posts": 1575
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "Go",
       "year": null,
       "posts_mentioning": 94,
-      "posts": 1575
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "HTML",
       "year": null,
-      "posts_mentioning": 176,
-      "posts": 1575
+      "posts_mentioning": 177,
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "Java",
       "year": null,
       "posts_mentioning": 127,
-      "posts": 1575
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "JavaScript",
       "year": null,
-      "posts_mentioning": 504,
-      "posts": 1575
+      "posts_mentioning": 505,
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "Kubernetes",
       "year": null,
       "posts_mentioning": 120,
-      "posts": 1575
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "Laravel",
       "year": null,
-      "posts_mentioning": 104,
-      "posts": 1575
+      "posts_mentioning": 105,
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "Microservices",
       "year": null,
       "posts_mentioning": 88,
-      "posts": 1575
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "MongoDB",
       "year": null,
       "posts_mentioning": 79,
-      "posts": 1575
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "MySQL",
       "year": null,
-      "posts_mentioning": 117,
-      "posts": 1575
+      "posts_mentioning": 118,
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "NestJS",
       "year": null,
-      "posts_mentioning": 78,
-      "posts": 1575
+      "posts_mentioning": 79,
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "Next.js",
       "year": null,
-      "posts_mentioning": 176,
-      "posts": 1575
+      "posts_mentioning": 178,
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "Node.js",
       "year": null,
-      "posts_mentioning": 446,
-      "posts": 1575
+      "posts_mentioning": 448,
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "Nuxt",
       "year": null,
       "posts_mentioning": 28,
-      "posts": 1575
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "PHP",
       "year": null,
-      "posts_mentioning": 215,
-      "posts": 1575
+      "posts_mentioning": 216,
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "PostgreSQL",
       "year": null,
-      "posts_mentioning": 412,
-      "posts": 1575
+      "posts_mentioning": 413,
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "Python",
       "year": null,
       "posts_mentioning": 323,
-      "posts": 1575
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "RAG",
       "year": null,
       "posts_mentioning": 21,
-      "posts": 1575
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "REST",
       "year": null,
-      "posts_mentioning": 228,
-      "posts": 1575
+      "posts_mentioning": 229,
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "React",
       "year": null,
-      "posts_mentioning": 751,
-      "posts": 1575
+      "posts_mentioning": 755,
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "React Native",
       "year": null,
       "posts_mentioning": 56,
-      "posts": 1575
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "Redis",
       "year": null,
-      "posts_mentioning": 149,
-      "posts": 1575
+      "posts_mentioning": 151,
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "SOLID",
       "year": null,
       "posts_mentioning": 59,
-      "posts": 1575
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "SQL",
       "year": null,
-      "posts_mentioning": 193,
-      "posts": 1575
+      "posts_mentioning": 194,
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "Tailwind CSS",
       "year": null,
-      "posts_mentioning": 64,
-      "posts": 1575
+      "posts_mentioning": 66,
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "TypeScript",
       "year": null,
-      "posts_mentioning": 480,
-      "posts": 1575
+      "posts_mentioning": 483,
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "Vite",
       "year": null,
-      "posts_mentioning": 37,
-      "posts": 1575
+      "posts_mentioning": 38,
+      "posts": 1579
     },
     {
       "group": "fullstack_all",
       "skill": "Vue.js",
       "year": null,
       "posts_mentioning": 199,
-      "posts": 1575
+      "posts": 1579
     },
     {
       "group": "fullstack_middle",
       "skill": ".NET",
       "year": null,
       "posts_mentioning": 45,
-      "posts": 393
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "Angular",
       "year": null,
       "posts_mentioning": 43,
-      "posts": 393
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "C#",
       "year": null,
       "posts_mentioning": 35,
-      "posts": 393
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "CI/CD",
       "year": null,
       "posts_mentioning": 67,
-      "posts": 393
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "CSS",
       "year": null,
-      "posts_mentioning": 57,
-      "posts": 393
+      "posts_mentioning": 58,
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "Django",
       "year": null,
       "posts_mentioning": 21,
-      "posts": 393
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "Docker",
       "year": null,
-      "posts_mentioning": 85,
-      "posts": 393
+      "posts_mentioning": 86,
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "FastAPI",
       "year": null,
       "posts_mentioning": 20,
-      "posts": 393
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "Git",
       "year": null,
-      "posts_mentioning": 99,
-      "posts": 393
+      "posts_mentioning": 100,
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "HTML",
       "year": null,
-      "posts_mentioning": 55,
-      "posts": 393
+      "posts_mentioning": 56,
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "Java",
       "year": null,
       "posts_mentioning": 33,
-      "posts": 393
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "JavaScript",
       "year": null,
-      "posts_mentioning": 166,
-      "posts": 393
+      "posts_mentioning": 167,
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "Kafka",
       "year": null,
       "posts_mentioning": 20,
-      "posts": 393
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "Kubernetes",
       "year": null,
       "posts_mentioning": 29,
-      "posts": 393
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "Laravel",
       "year": null,
-      "posts_mentioning": 54,
-      "posts": 393
+      "posts_mentioning": 55,
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "Linux",
       "year": null,
       "posts_mentioning": 21,
-      "posts": 393
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "Microservices",
       "year": null,
       "posts_mentioning": 31,
-      "posts": 393
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "MongoDB",
       "year": null,
       "posts_mentioning": 27,
-      "posts": 393
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "MySQL",
       "year": null,
-      "posts_mentioning": 44,
-      "posts": 393
+      "posts_mentioning": 45,
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "NestJS",
       "year": null,
       "posts_mentioning": 25,
-      "posts": 393
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "Next.js",
       "year": null,
-      "posts_mentioning": 49,
-      "posts": 393
+      "posts_mentioning": 51,
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "Node.js",
       "year": null,
-      "posts_mentioning": 93,
-      "posts": 393
+      "posts_mentioning": 94,
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "PHP",
       "year": null,
-      "posts_mentioning": 88,
-      "posts": 393
+      "posts_mentioning": 89,
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "PostgreSQL",
       "year": null,
       "posts_mentioning": 118,
-      "posts": 393
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "Python",
       "year": null,
       "posts_mentioning": 75,
-      "posts": 393
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "REST",
       "year": null,
-      "posts_mentioning": 71,
-      "posts": 393
+      "posts_mentioning": 72,
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "RabbitMQ",
       "year": null,
       "posts_mentioning": 21,
-      "posts": 393
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "React",
       "year": null,
-      "posts_mentioning": 193,
-      "posts": 393
+      "posts_mentioning": 195,
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "Redis",
       "year": null,
-      "posts_mentioning": 47,
-      "posts": 393
+      "posts_mentioning": 48,
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "SQL",
       "year": null,
       "posts_mentioning": 61,
-      "posts": 393
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "Tailwind CSS",
       "year": null,
-      "posts_mentioning": 24,
-      "posts": 393
+      "posts_mentioning": 25,
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "TypeScript",
       "year": null,
-      "posts_mentioning": 125,
-      "posts": 393
+      "posts_mentioning": 126,
+      "posts": 395
     },
     {
       "group": "fullstack_middle",
       "skill": "Vue.js",
       "year": null,
       "posts_mentioning": 66,
-      "posts": 393
+      "posts": 395
     },
     {
       "group": "fullstack_senior",
       "skill": ".NET",
       "year": null,
       "posts_mentioning": 46,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "AWS",
       "year": null,
       "posts_mentioning": 28,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "Angular",
       "year": null,
       "posts_mentioning": 47,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "C#",
       "year": null,
       "posts_mentioning": 47,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "CI/CD",
       "year": null,
       "posts_mentioning": 73,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "CSS",
       "year": null,
       "posts_mentioning": 26,
-      "posts": 551
-    },
-    {
-      "group": "fullstack_senior",
-      "skill": "Claude Code",
-      "year": null,
-      "posts_mentioning": 24,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "Docker",
       "year": null,
       "posts_mentioning": 108,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "FastAPI",
       "year": null,
       "posts_mentioning": 31,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "Git",
       "year": null,
-      "posts_mentioning": 46,
-      "posts": 551
+      "posts_mentioning": 47,
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "Go",
       "year": null,
       "posts_mentioning": 58,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "HTML",
       "year": null,
       "posts_mentioning": 28,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "Java",
       "year": null,
       "posts_mentioning": 58,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "JavaScript",
       "year": null,
       "posts_mentioning": 122,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "Kafka",
       "year": null,
       "posts_mentioning": 27,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "Kubernetes",
       "year": null,
       "posts_mentioning": 65,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "Linux",
       "year": null,
       "posts_mentioning": 26,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "Microservices",
       "year": null,
       "posts_mentioning": 31,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "MySQL",
       "year": null,
       "posts_mentioning": 25,
-      "posts": 551
+      "posts": 552
+    },
+    {
+      "group": "fullstack_senior",
+      "skill": "NestJS",
+      "year": null,
+      "posts_mentioning": 25,
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "Next.js",
       "year": null,
       "posts_mentioning": 47,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "Node.js",
       "year": null,
       "posts_mentioning": 169,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "PHP",
       "year": null,
       "posts_mentioning": 45,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "PostgreSQL",
       "year": null,
-      "posts_mentioning": 143,
-      "posts": 551
+      "posts_mentioning": 144,
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "Python",
       "year": null,
       "posts_mentioning": 119,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "REST",
       "year": null,
       "posts_mentioning": 68,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "React",
       "year": null,
-      "posts_mentioning": 285,
-      "posts": 551
+      "posts_mentioning": 286,
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "Redis",
       "year": null,
-      "posts_mentioning": 48,
-      "posts": 551
+      "posts_mentioning": 49,
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "SQL",
       "year": null,
-      "posts_mentioning": 56,
-      "posts": 551
+      "posts_mentioning": 57,
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "TypeScript",
       "year": null,
-      "posts_mentioning": 183,
-      "posts": 551
+      "posts_mentioning": 184,
+      "posts": 552
     },
     {
       "group": "fullstack_senior",
       "skill": "Vue.js",
       "year": null,
       "posts_mentioning": 60,
-      "posts": 551
+      "posts": 552
     },
     {
       "group": "it_all",
       "skill": "1С",
       "year": null,
-      "posts_mentioning": 1445,
-      "posts": 41890
+      "posts_mentioning": 1447,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "Airflow",
       "year": null,
-      "posts_mentioning": 1340,
-      "posts": 41890
+      "posts_mentioning": 1342,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "C#",
       "year": null,
-      "posts_mentioning": 1463,
-      "posts": 41890
+      "posts_mentioning": 1464,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "CI/CD",
       "year": null,
-      "posts_mentioning": 4202,
-      "posts": 41890
+      "posts_mentioning": 4206,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "CSS",
       "year": null,
-      "posts_mentioning": 1706,
-      "posts": 41890
+      "posts_mentioning": 1709,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "ClickHouse",
       "year": null,
-      "posts_mentioning": 1683,
-      "posts": 41890
+      "posts_mentioning": 1684,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "DevOps",
       "year": null,
-      "posts_mentioning": 2273,
-      "posts": 41890
+      "posts_mentioning": 2275,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "Docker",
       "year": null,
-      "posts_mentioning": 5207,
-      "posts": 41890
+      "posts_mentioning": 5211,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "FastAPI",
       "year": null,
       "posts_mentioning": 1607,
-      "posts": 41890
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "Git",
       "year": null,
-      "posts_mentioning": 4848,
-      "posts": 41890
+      "posts_mentioning": 4854,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "GitLab CI",
       "year": null,
-      "posts_mentioning": 908,
-      "posts": 41890
+      "posts_mentioning": 910,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "Go",
       "year": null,
-      "posts_mentioning": 2661,
-      "posts": 41890
+      "posts_mentioning": 2662,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "Grafana",
       "year": null,
       "posts_mentioning": 1148,
-      "posts": 41890
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "HTML",
       "year": null,
-      "posts_mentioning": 1657,
-      "posts": 41890
+      "posts_mentioning": 1659,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "HTTP",
       "year": null,
-      "posts_mentioning": 1421,
-      "posts": 41890
+      "posts_mentioning": 1424,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "Java",
       "year": null,
-      "posts_mentioning": 4532,
-      "posts": 41890
+      "posts_mentioning": 4536,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "JavaScript",
       "year": null,
-      "posts_mentioning": 3532,
-      "posts": 41890
+      "posts_mentioning": 3535,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "Jira",
       "year": null,
-      "posts_mentioning": 1341,
-      "posts": 41890
+      "posts_mentioning": 1342,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "Kafka",
       "year": null,
-      "posts_mentioning": 3503,
-      "posts": 41890
+      "posts_mentioning": 3506,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "Kubernetes",
       "year": null,
-      "posts_mentioning": 3783,
-      "posts": 41890
+      "posts_mentioning": 3786,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "LangChain",
       "year": null,
       "posts_mentioning": 399,
-      "posts": 41890
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "Linux",
       "year": null,
-      "posts_mentioning": 3872,
-      "posts": 41890
+      "posts_mentioning": 3874,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "Microservices",
       "year": null,
-      "posts_mentioning": 2571,
-      "posts": 41890
+      "posts_mentioning": 2572,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "Next.js",
       "year": null,
-      "posts_mentioning": 632,
-      "posts": 41890
+      "posts_mentioning": 634,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "Node.js",
       "year": null,
-      "posts_mentioning": 1545,
-      "posts": 41890
+      "posts_mentioning": 1547,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "Playwright",
       "year": null,
-      "posts_mentioning": 465,
-      "posts": 41890
+      "posts_mentioning": 466,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "PostgreSQL",
       "year": null,
-      "posts_mentioning": 5937,
-      "posts": 41890
+      "posts_mentioning": 5942,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "Postman",
       "year": null,
-      "posts_mentioning": 841,
-      "posts": 41890
+      "posts_mentioning": 843,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "Prometheus",
       "year": null,
       "posts_mentioning": 914,
-      "posts": 41890
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "PyTorch",
       "year": null,
       "posts_mentioning": 678,
-      "posts": 41890
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "Python",
       "year": null,
-      "posts_mentioning": 10275,
-      "posts": 41890
+      "posts_mentioning": 10283,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "RAG",
       "year": null,
-      "posts_mentioning": 633,
-      "posts": 41890
+      "posts_mentioning": 634,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "REST",
       "year": null,
-      "posts_mentioning": 4366,
-      "posts": 41890
+      "posts_mentioning": 4371,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "RabbitMQ",
       "year": null,
-      "posts_mentioning": 1712,
-      "posts": 41890
+      "posts_mentioning": 1713,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "React",
       "year": null,
-      "posts_mentioning": 3548,
-      "posts": 41890
+      "posts_mentioning": 3552,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "Redis",
       "year": null,
-      "posts_mentioning": 1997,
-      "posts": 41890
+      "posts_mentioning": 2000,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "SQL",
       "year": null,
-      "posts_mentioning": 7562,
-      "posts": 41890
+      "posts_mentioning": 7573,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "TypeScript",
       "year": null,
-      "posts_mentioning": 3091,
-      "posts": 41890
+      "posts_mentioning": 3094,
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "gRPC",
       "year": null,
       "posts_mentioning": 879,
-      "posts": 41890
+      "posts": 41916
     },
     {
       "group": "it_all",
       "skill": "ООП",
       "year": null,
-      "posts_mentioning": 1498,
-      "posts": 41890
+      "posts_mentioning": 1502,
+      "posts": 41916
     },
     {
       "group": "it_junior",
       "skill": "Agile",
       "year": null,
-      "posts_mentioning": 133,
-      "posts": 7226
+      "posts_mentioning": 134,
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "BPMN",
       "year": null,
       "posts_mentioning": 116,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "C#",
       "year": null,
-      "posts_mentioning": 256,
-      "posts": 7226
+      "posts_mentioning": 257,
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "CI/CD",
       "year": null,
-      "posts_mentioning": 357,
-      "posts": 7226
+      "posts_mentioning": 358,
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "CSS",
       "year": null,
-      "posts_mentioning": 556,
-      "posts": 7226
+      "posts_mentioning": 557,
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "DevOps",
       "year": null,
       "posts_mentioning": 301,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "Django",
       "year": null,
       "posts_mentioning": 221,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "Docker",
       "year": null,
       "posts_mentioning": 701,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "Excel",
       "year": null,
       "posts_mentioning": 350,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "FastAPI",
       "year": null,
       "posts_mentioning": 286,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "Git",
       "year": null,
       "posts_mentioning": 1240,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "Go",
       "year": null,
       "posts_mentioning": 268,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "HTML",
       "year": null,
       "posts_mentioning": 571,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "HTTP",
       "year": null,
-      "posts_mentioning": 290,
-      "posts": 7226
+      "posts_mentioning": 291,
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "Java",
       "year": null,
-      "posts_mentioning": 731,
-      "posts": 7226
+      "posts_mentioning": 734,
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "JavaScript",
       "year": null,
-      "posts_mentioning": 811,
-      "posts": 7226
+      "posts_mentioning": 812,
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "Jira",
       "year": null,
       "posts_mentioning": 264,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "Kafka",
       "year": null,
       "posts_mentioning": 237,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "Linux",
       "year": null,
       "posts_mentioning": 555,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "Microservices",
       "year": null,
       "posts_mentioning": 218,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "Next.js",
       "year": null,
       "posts_mentioning": 113,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "Node.js",
       "year": null,
       "posts_mentioning": 225,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "PostgreSQL",
       "year": null,
       "posts_mentioning": 718,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "Postman",
       "year": null,
-      "posts_mentioning": 246,
-      "posts": 7226
+      "posts_mentioning": 247,
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "Python",
       "year": null,
-      "posts_mentioning": 1862,
-      "posts": 7226
+      "posts_mentioning": 1864,
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "RAG",
       "year": null,
-      "posts_mentioning": 81,
-      "posts": 7226
+      "posts_mentioning": 82,
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "REST",
       "year": null,
-      "posts_mentioning": 732,
-      "posts": 7226
+      "posts_mentioning": 733,
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "React",
       "year": null,
       "posts_mentioning": 619,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "SQL",
       "year": null,
-      "posts_mentioning": 1593,
-      "posts": 7226
+      "posts_mentioning": 1595,
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "SQLAlchemy",
       "year": null,
       "posts_mentioning": 71,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "Scrum",
       "year": null,
       "posts_mentioning": 110,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "Selenium",
       "year": null,
-      "posts_mentioning": 110,
-      "posts": 7226
+      "posts_mentioning": 112,
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "Spring",
       "year": null,
       "posts_mentioning": 221,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "Spring Boot",
       "year": null,
       "posts_mentioning": 111,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "TypeScript",
       "year": null,
       "posts_mentioning": 497,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "UML",
       "year": null,
       "posts_mentioning": 81,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "Vue.js",
       "year": null,
       "posts_mentioning": 217,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "gRPC",
       "year": null,
       "posts_mentioning": 67,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "pandas",
       "year": null,
       "posts_mentioning": 217,
-      "posts": 7226
+      "posts": 7232
     },
     {
       "group": "it_junior",
       "skill": "ООП",
       "year": null,
-      "posts_mentioning": 441,
-      "posts": 7226
+      "posts_mentioning": 442,
+      "posts": 7232
     },
     {
       "group": "it_middle",
       "skill": "1С",
       "year": null,
-      "posts_mentioning": 364,
-      "posts": 8448
+      "posts_mentioning": 365,
+      "posts": 8453
+    },
+    {
+      "group": "it_middle",
+      "skill": "Airflow",
+      "year": null,
+      "posts_mentioning": 280,
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "C#",
       "year": null,
       "posts_mentioning": 370,
-      "posts": 8448
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "CI/CD",
       "year": null,
-      "posts_mentioning": 939,
-      "posts": 8448
+      "posts_mentioning": 940,
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "CSS",
       "year": null,
-      "posts_mentioning": 370,
-      "posts": 8448
+      "posts_mentioning": 372,
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "ClickHouse",
       "year": null,
       "posts_mentioning": 354,
-      "posts": 8448
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "DevOps",
       "year": null,
       "posts_mentioning": 414,
-      "posts": 8448
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "Docker",
       "year": null,
-      "posts_mentioning": 1287,
-      "posts": 8448
+      "posts_mentioning": 1289,
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "FastAPI",
       "year": null,
       "posts_mentioning": 359,
-      "posts": 8448
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "Git",
       "year": null,
-      "posts_mentioning": 1154,
-      "posts": 8448
+      "posts_mentioning": 1157,
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "Go",
       "year": null,
       "posts_mentioning": 431,
-      "posts": 8448
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "Grafana",
       "year": null,
       "posts_mentioning": 280,
-      "posts": 8448
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "Greenplum",
       "year": null,
       "posts_mentioning": 118,
-      "posts": 8448
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "HTML",
       "year": null,
-      "posts_mentioning": 353,
-      "posts": 8448
+      "posts_mentioning": 355,
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "Java",
       "year": null,
-      "posts_mentioning": 993,
-      "posts": 8448
+      "posts_mentioning": 994,
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "JavaScript",
       "year": null,
-      "posts_mentioning": 788,
-      "posts": 8448
+      "posts_mentioning": 790,
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "Jira",
       "year": null,
-      "posts_mentioning": 291,
-      "posts": 8448
+      "posts_mentioning": 292,
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "Kafka",
       "year": null,
-      "posts_mentioning": 892,
-      "posts": 8448
+      "posts_mentioning": 893,
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "Kubernetes",
       "year": null,
       "posts_mentioning": 889,
-      "posts": 8448
-    },
-    {
-      "group": "it_middle",
-      "skill": "LangChain",
-      "year": null,
-      "posts_mentioning": 95,
-      "posts": 8448
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "Linux",
       "year": null,
-      "posts_mentioning": 710,
-      "posts": 8448
+      "posts_mentioning": 711,
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "Microservices",
       "year": null,
       "posts_mentioning": 550,
-      "posts": 8448
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "MySQL",
       "year": null,
-      "posts_mentioning": 394,
-      "posts": 8448
+      "posts_mentioning": 395,
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "Next.js",
       "year": null,
-      "posts_mentioning": 186,
-      "posts": 8448
+      "posts_mentioning": 188,
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "PHP",
       "year": null,
-      "posts_mentioning": 412,
-      "posts": 8448
+      "posts_mentioning": 413,
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "Playwright",
       "year": null,
       "posts_mentioning": 114,
-      "posts": 8448
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "PostgreSQL",
       "year": null,
-      "posts_mentioning": 1506,
-      "posts": 8448
+      "posts_mentioning": 1508,
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "Postman",
       "year": null,
       "posts_mentioning": 193,
-      "posts": 8448
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "Prometheus",
       "year": null,
       "posts_mentioning": 219,
-      "posts": 8448
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "Python",
       "year": null,
-      "posts_mentioning": 1852,
-      "posts": 8448
+      "posts_mentioning": 1854,
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "RAG",
       "year": null,
       "posts_mentioning": 143,
-      "posts": 8448
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "REST",
       "year": null,
-      "posts_mentioning": 1068,
-      "posts": 8448
+      "posts_mentioning": 1071,
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "RabbitMQ",
       "year": null,
-      "posts_mentioning": 488,
-      "posts": 8448
+      "posts_mentioning": 489,
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "React",
       "year": null,
-      "posts_mentioning": 792,
-      "posts": 8448
+      "posts_mentioning": 794,
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "Redis",
       "year": null,
-      "posts_mentioning": 488,
-      "posts": 8448
+      "posts_mentioning": 490,
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "SQL",
       "year": null,
-      "posts_mentioning": 1569,
-      "posts": 8448
+      "posts_mentioning": 1572,
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "TypeScript",
       "year": null,
-      "posts_mentioning": 685,
-      "posts": 8448
+      "posts_mentioning": 686,
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "Vite",
       "year": null,
       "posts_mentioning": 84,
-      "posts": 8448
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "gRPC",
       "year": null,
       "posts_mentioning": 175,
-      "posts": 8448
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "pytest",
       "year": null,
       "posts_mentioning": 156,
-      "posts": 8448
+      "posts": 8453
     },
     {
       "group": "it_middle",
       "skill": "ООП",
       "year": null,
-      "posts_mentioning": 322,
-      "posts": 8448
+      "posts_mentioning": 324,
+      "posts": 8453
     },
     {
       "group": "it_senior",
       "skill": ".NET",
       "year": null,
       "posts_mentioning": 421,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "1С",
       "year": null,
       "posts_mentioning": 385,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "1С:ERP",
       "year": null,
       "posts_mentioning": 103,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "AWS",
       "year": null,
       "posts_mentioning": 493,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "Airflow",
       "year": null,
       "posts_mentioning": 467,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "BPMN",
       "year": null,
       "posts_mentioning": 151,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "C#",
       "year": null,
       "posts_mentioning": 452,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "CI/CD",
       "year": null,
       "posts_mentioning": 1540,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "ClickHouse",
       "year": null,
       "posts_mentioning": 642,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "DevOps",
       "year": null,
       "posts_mentioning": 799,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "Docker",
       "year": null,
-      "posts_mentioning": 1729,
-      "posts": 12303
+      "posts_mentioning": 1730,
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "FastAPI",
       "year": null,
       "posts_mentioning": 516,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "Git",
       "year": null,
-      "posts_mentioning": 1062,
-      "posts": 12303
+      "posts_mentioning": 1063,
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "GitLab",
       "year": null,
       "posts_mentioning": 447,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "GitLab CI",
       "year": null,
       "posts_mentioning": 325,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "Go",
       "year": null,
-      "posts_mentioning": 1156,
-      "posts": 12303
+      "posts_mentioning": 1157,
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "Grafana",
       "year": null,
       "posts_mentioning": 395,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "Java",
       "year": null,
       "posts_mentioning": 1428,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "JavaScript",
       "year": null,
       "posts_mentioning": 880,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "Kafka",
       "year": null,
-      "posts_mentioning": 1397,
-      "posts": 12303
+      "posts_mentioning": 1398,
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "Kubernetes",
       "year": null,
-      "posts_mentioning": 1559,
-      "posts": 12303
+      "posts_mentioning": 1561,
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "LangChain",
       "year": null,
       "posts_mentioning": 130,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "Linux",
       "year": null,
       "posts_mentioning": 1162,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "Microservices",
       "year": null,
-      "posts_mentioning": 1003,
-      "posts": 12303
+      "posts_mentioning": 1004,
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "Node.js",
       "year": null,
       "posts_mentioning": 591,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "Observability",
       "year": null,
       "posts_mentioning": 138,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "Playwright",
       "year": null,
       "posts_mentioning": 151,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "PostgreSQL",
       "year": null,
-      "posts_mentioning": 2089,
-      "posts": 12303
+      "posts_mentioning": 2090,
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "Prometheus",
       "year": null,
       "posts_mentioning": 337,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "PyTorch",
       "year": null,
       "posts_mentioning": 224,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "Python",
       "year": null,
       "posts_mentioning": 3096,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "RAG",
       "year": null,
       "posts_mentioning": 205,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "REST",
       "year": null,
       "posts_mentioning": 1217,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "RabbitMQ",
       "year": null,
       "posts_mentioning": 643,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "React",
       "year": null,
-      "posts_mentioning": 1064,
-      "posts": 12303
+      "posts_mentioning": 1065,
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "Redis",
       "year": null,
-      "posts_mentioning": 789,
-      "posts": 12303
+      "posts_mentioning": 790,
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "SQL",
       "year": null,
-      "posts_mentioning": 2056,
-      "posts": 12303
+      "posts_mentioning": 2058,
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "TypeScript",
       "year": null,
-      "posts_mentioning": 1028,
-      "posts": 12303
+      "posts_mentioning": 1029,
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "Vite",
       "year": null,
-      "posts_mentioning": 96,
-      "posts": 12303
+      "posts_mentioning": 97,
+      "posts": 12306
     },
     {
       "group": "it_senior",
       "skill": "gRPC",
       "year": null,
       "posts_mentioning": 395,
-      "posts": 12303
+      "posts": 12306
     },
     {
       "group": "ml_all",
       "skill": "A/B-тесты",
       "year": null,
       "posts_mentioning": 184,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "Airflow",
       "year": null,
       "posts_mentioning": 260,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "Azure",
       "year": null,
       "posts_mentioning": 55,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "CI/CD",
       "year": null,
       "posts_mentioning": 338,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "CatBoost",
       "year": null,
       "posts_mentioning": 136,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "DevOps",
       "year": null,
       "posts_mentioning": 155,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "Docker",
       "year": null,
       "posts_mentioning": 619,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "FAISS",
       "year": null,
       "posts_mentioning": 46,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "FastAPI",
       "year": null,
       "posts_mentioning": 284,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "Fine-tuning",
       "year": null,
       "posts_mentioning": 115,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "GPT",
       "year": null,
       "posts_mentioning": 110,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "Git",
       "year": null,
       "posts_mentioning": 350,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "Hadoop",
       "year": null,
       "posts_mentioning": 168,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "Hugging Face",
       "year": null,
       "posts_mentioning": 130,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "Kafka",
       "year": null,
       "posts_mentioning": 203,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "Kubernetes",
       "year": null,
       "posts_mentioning": 371,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "LangChain",
       "year": null,
       "posts_mentioning": 270,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "LangGraph",
       "year": null,
       "posts_mentioning": 148,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "Linux",
       "year": null,
       "posts_mentioning": 156,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "LlamaIndex",
       "year": null,
       "posts_mentioning": 109,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "MLOps",
       "year": null,
-      "posts_mentioning": 307,
-      "posts": 3671
+      "posts_mentioning": 308,
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "MLflow",
       "year": null,
       "posts_mentioning": 176,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "Microservices",
       "year": null,
       "posts_mentioning": 148,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "NumPy",
       "year": null,
       "posts_mentioning": 329,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "PostgreSQL",
       "year": null,
       "posts_mentioning": 295,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "Prompt engineering",
       "year": null,
       "posts_mentioning": 82,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "PyTorch",
       "year": null,
       "posts_mentioning": 626,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "Python",
       "year": null,
-      "posts_mentioning": 1908,
-      "posts": 3671
+      "posts_mentioning": 1909,
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "Qdrant",
       "year": null,
       "posts_mentioning": 75,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "RAG",
       "year": null,
-      "posts_mentioning": 436,
-      "posts": 3671
+      "posts_mentioning": 437,
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "REST",
       "year": null,
       "posts_mentioning": 192,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "Redis",
       "year": null,
       "posts_mentioning": 128,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "S3",
       "year": null,
       "posts_mentioning": 65,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "SQL",
       "year": null,
-      "posts_mentioning": 730,
-      "posts": 3671
+      "posts_mentioning": 731,
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "Spark",
       "year": null,
       "posts_mentioning": 195,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "TensorFlow",
       "year": null,
       "posts_mentioning": 245,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "Transformers",
       "year": null,
-      "posts_mentioning": 154,
-      "posts": 3671
+      "posts_mentioning": 155,
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "pandas",
       "year": null,
       "posts_mentioning": 368,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "scikit-learn",
       "year": null,
       "posts_mentioning": 318,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_all",
       "skill": "vLLM",
       "year": null,
       "posts_mentioning": 116,
-      "posts": 3671
+      "posts": 3672
     },
     {
       "group": "ml_junior",
       "skill": "A/B-тесты",
       "year": null,
       "posts_mentioning": 32,
-      "posts": 496
+      "posts": 497
     },
     {
       "group": "ml_junior",
       "skill": "Airflow",
       "year": null,
       "posts_mentioning": 21,
-      "posts": 496
+      "posts": 497
     },
     {
       "group": "ml_junior",
       "skill": "CI/CD",
       "year": null,
       "posts_mentioning": 21,
-      "posts": 496
+      "posts": 497
     },
     {
       "group": "ml_junior",
       "skill": "CatBoost",
       "year": null,
       "posts_mentioning": 21,
-      "posts": 496
+      "posts": 497
     },
     {
       "group": "ml_junior",
       "skill": "Docker",
       "year": null,
       "posts_mentioning": 55,
-      "posts": 496
+      "posts": 497
     },
     {
       "group": "ml_junior",
       "skill": "FastAPI",
       "year": null,
       "posts_mentioning": 32,
-      "posts": 496
+      "posts": 497
     },
     {
       "group": "ml_junior",
       "skill": "Git",
       "year": null,
       "posts_mentioning": 68,
-      "posts": 496
+      "posts": 497
     },
     {
       "group": "ml_junior",
       "skill": "LangChain",
       "year": null,
       "posts_mentioning": 33,
-      "posts": 496
+      "posts": 497
     },
     {
       "group": "ml_junior",
       "skill": "LangGraph",
       "year": null,
       "posts_mentioning": 22,
-      "posts": 496
+      "posts": 497
     },
     {
       "group": "ml_junior",
       "skill": "Linux",
       "year": null,
       "posts_mentioning": 21,
-      "posts": 496
+      "posts": 497
     },
     {
       "group": "ml_junior",
       "skill": "NumPy",
       "year": null,
       "posts_mentioning": 70,
-      "posts": 496
+      "posts": 497
     },
     {
       "group": "ml_junior",
       "skill": "PostgreSQL",
       "year": null,
       "posts_mentioning": 22,
-      "posts": 496
+      "posts": 497
     },
     {
       "group": "ml_junior",
       "skill": "PyTorch",
       "year": null,
       "posts_mentioning": 81,
-      "posts": 496
+      "posts": 497
     },
     {
       "group": "ml_junior",
       "skill": "Python",
       "year": null,
-      "posts_mentioning": 324,
-      "posts": 496
+      "posts_mentioning": 325,
+      "posts": 497
     },
     {
       "group": "ml_junior",
       "skill": "RAG",
       "year": null,
-      "posts_mentioning": 55,
-      "posts": 496
+      "posts_mentioning": 56,
+      "posts": 497
     },
     {
       "group": "ml_junior",
       "skill": "REST",
       "year": null,
       "posts_mentioning": 29,
-      "posts": 496
+      "posts": 497
     },
     {
       "group": "ml_junior",
       "skill": "SQL",
       "year": null,
-      "posts_mentioning": 148,
-      "posts": 496
+      "posts_mentioning": 149,
+      "posts": 497
     },
     {
       "group": "ml_junior",
       "skill": "TensorFlow",
       "year": null,
       "posts_mentioning": 28,
-      "posts": 496
+      "posts": 497
     },
     {
       "group": "ml_junior",
       "skill": "Transformers",
       "year": null,
-      "posts_mentioning": 28,
-      "posts": 496
+      "posts_mentioning": 29,
+      "posts": 497
     },
     {
       "group": "ml_junior",
       "skill": "pandas",
       "year": null,
       "posts_mentioning": 79,
-      "posts": 496
+      "posts": 497
     },
     {
       "group": "ml_junior",
       "skill": "scikit-learn",
       "year": null,
       "posts_mentioning": 60,
-      "posts": 496
+      "posts": 497
     },
     {
       "group": "ml_junior",
       "skill": "ООП",
       "year": null,
       "posts_mentioning": 21,
-      "posts": 496
+      "posts": 497
     },
     {
       "group": "ml_middle",
@@ -9013,491 +9013,491 @@
       "group": "qa_all",
       "skill": "Allure",
       "year": null,
-      "posts_mentioning": 265,
-      "posts": 5884
+      "posts_mentioning": 266,
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "Android",
       "year": null,
       "posts_mentioning": 276,
-      "posts": 5884
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "Bash",
       "year": null,
-      "posts_mentioning": 109,
-      "posts": 5884
+      "posts_mentioning": 110,
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "C#",
       "year": null,
-      "posts_mentioning": 267,
-      "posts": 5884
+      "posts_mentioning": 268,
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "CI/CD",
       "year": null,
-      "posts_mentioning": 661,
-      "posts": 5884
+      "posts_mentioning": 663,
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "Confluence",
       "year": null,
       "posts_mentioning": 182,
-      "posts": 5884
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "DevTools",
       "year": null,
       "posts_mentioning": 219,
-      "posts": 5884
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "Docker",
       "year": null,
-      "posts_mentioning": 351,
-      "posts": 5884
+      "posts_mentioning": 352,
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "Git",
       "year": null,
-      "posts_mentioning": 636,
-      "posts": 5884
+      "posts_mentioning": 637,
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "GitLab CI",
       "year": null,
-      "posts_mentioning": 193,
-      "posts": 5884
+      "posts_mentioning": 194,
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "Go",
       "year": null,
       "posts_mentioning": 127,
-      "posts": 5884
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "Grafana",
       "year": null,
       "posts_mentioning": 126,
-      "posts": 5884
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "HTTP",
       "year": null,
-      "posts_mentioning": 294,
-      "posts": 5884
+      "posts_mentioning": 295,
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "JSON",
       "year": null,
       "posts_mentioning": 208,
-      "posts": 5884
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "Java",
       "year": null,
-      "posts_mentioning": 966,
-      "posts": 5884
+      "posts_mentioning": 969,
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "JavaScript",
       "year": null,
-      "posts_mentioning": 280,
-      "posts": 5884
+      "posts_mentioning": 281,
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "Jenkins",
       "year": null,
-      "posts_mentioning": 240,
-      "posts": 5884
+      "posts_mentioning": 241,
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "Jira",
       "year": null,
       "posts_mentioning": 476,
-      "posts": 5884
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "Kafka",
       "year": null,
       "posts_mentioning": 359,
-      "posts": 5884
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "Kaspersky",
       "year": null,
       "posts_mentioning": 81,
-      "posts": 5884
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "Kibana",
       "year": null,
       "posts_mentioning": 117,
-      "posts": 5884
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "Kubernetes",
       "year": null,
       "posts_mentioning": 231,
-      "posts": 5884
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "Linux",
       "year": null,
-      "posts_mentioning": 410,
-      "posts": 5884
+      "posts_mentioning": 411,
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "Microservices",
       "year": null,
       "posts_mentioning": 267,
-      "posts": 5884
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "Playwright",
       "year": null,
-      "posts_mentioning": 312,
-      "posts": 5884
+      "posts_mentioning": 313,
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "PostgreSQL",
       "year": null,
-      "posts_mentioning": 339,
-      "posts": 5884
+      "posts_mentioning": 340,
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "Postman",
       "year": null,
-      "posts_mentioning": 726,
-      "posts": 5884
+      "posts_mentioning": 728,
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "Python",
       "year": null,
-      "posts_mentioning": 943,
-      "posts": 5884
+      "posts_mentioning": 945,
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "REST",
       "year": null,
-      "posts_mentioning": 826,
-      "posts": 5884
+      "posts_mentioning": 828,
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "RabbitMQ",
       "year": null,
       "posts_mentioning": 152,
-      "posts": 5884
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "Redis",
       "year": null,
       "posts_mentioning": 68,
-      "posts": 5884
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "SOAP",
       "year": null,
       "posts_mentioning": 224,
-      "posts": 5884
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "SQL",
       "year": null,
-      "posts_mentioning": 1147,
-      "posts": 5884
+      "posts_mentioning": 1149,
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "Selenium",
       "year": null,
-      "posts_mentioning": 398,
-      "posts": 5884
+      "posts_mentioning": 400,
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "Swagger",
       "year": null,
-      "posts_mentioning": 297,
-      "posts": 5884
+      "posts_mentioning": 298,
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "TestNG",
       "year": null,
-      "posts_mentioning": 110,
-      "posts": 5884
+      "posts_mentioning": 111,
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "TypeScript",
       "year": null,
       "posts_mentioning": 171,
-      "posts": 5884
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "gRPC",
       "year": null,
       "posts_mentioning": 87,
-      "posts": 5884
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "iOS",
       "year": null,
       "posts_mentioning": 224,
-      "posts": 5884
+      "posts": 5893
     },
     {
       "group": "qa_all",
       "skill": "pytest",
       "year": null,
-      "posts_mentioning": 279,
-      "posts": 5884
+      "posts_mentioning": 281,
+      "posts": 5893
     },
     {
       "group": "qa_junior",
       "skill": "Allure",
       "year": null,
       "posts_mentioning": 38,
-      "posts": 1518
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "Android",
       "year": null,
       "posts_mentioning": 81,
-      "posts": 1518
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "C#",
       "year": null,
-      "posts_mentioning": 29,
-      "posts": 1518
+      "posts_mentioning": 30,
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "CI/CD",
       "year": null,
-      "posts_mentioning": 59,
-      "posts": 1518
+      "posts_mentioning": 60,
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "CSS",
       "year": null,
-      "posts_mentioning": 52,
-      "posts": 1518
+      "posts_mentioning": 53,
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "DevTools",
       "year": null,
       "posts_mentioning": 88,
-      "posts": 1518
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "Docker",
       "year": null,
       "posts_mentioning": 35,
-      "posts": 1518
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "Git",
       "year": null,
       "posts_mentioning": 159,
-      "posts": 1518
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "HTML",
       "year": null,
       "posts_mentioning": 60,
-      "posts": 1518
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "HTTP",
       "year": null,
-      "posts_mentioning": 69,
-      "posts": 1518
+      "posts_mentioning": 70,
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "JSON",
       "year": null,
       "posts_mentioning": 49,
-      "posts": 1518
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "Java",
       "year": null,
-      "posts_mentioning": 163,
-      "posts": 1518
+      "posts_mentioning": 166,
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "JavaScript",
       "year": null,
-      "posts_mentioning": 68,
-      "posts": 1518
+      "posts_mentioning": 69,
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "Jira",
       "year": null,
       "posts_mentioning": 132,
-      "posts": 1518
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "Linux",
       "year": null,
       "posts_mentioning": 95,
-      "posts": 1518
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "Playwright",
       "year": null,
-      "posts_mentioning": 31,
-      "posts": 1518
+      "posts_mentioning": 32,
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "PostgreSQL",
       "year": null,
       "posts_mentioning": 35,
-      "posts": 1518
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "Postman",
       "year": null,
-      "posts_mentioning": 217,
-      "posts": 1518
+      "posts_mentioning": 218,
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "Python",
       "year": null,
-      "posts_mentioning": 159,
-      "posts": 1518
+      "posts_mentioning": 160,
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "REST",
       "year": null,
-      "posts_mentioning": 140,
-      "posts": 1518
+      "posts_mentioning": 141,
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "SDLC",
       "year": null,
-      "posts_mentioning": 30,
-      "posts": 1518
+      "posts_mentioning": 31,
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "SOAP",
       "year": null,
       "posts_mentioning": 30,
-      "posts": 1518
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "SQL",
       "year": null,
-      "posts_mentioning": 298,
-      "posts": 1518
+      "posts_mentioning": 299,
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "Selenium",
       "year": null,
-      "posts_mentioning": 77,
-      "posts": 1518
+      "posts_mentioning": 79,
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "Swagger",
       "year": null,
       "posts_mentioning": 73,
-      "posts": 1518
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "TypeScript",
       "year": null,
       "posts_mentioning": 30,
-      "posts": 1518
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "Windows",
       "year": null,
       "posts_mentioning": 31,
-      "posts": 1518
-    },
-    {
-      "group": "qa_junior",
-      "skill": "YouTrack",
-      "year": null,
-      "posts_mentioning": 28,
-      "posts": 1518
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "iOS",
       "year": null,
       "posts_mentioning": 63,
-      "posts": 1518
+      "posts": 1523
     },
     {
       "group": "qa_junior",
       "skill": "pytest",
       "year": null,
-      "posts_mentioning": 34,
-      "posts": 1518
+      "posts_mentioning": 35,
+      "posts": 1523
+    },
+    {
+      "group": "qa_junior",
+      "skill": "ООП",
+      "year": null,
+      "posts_mentioning": 29,
+      "posts": 1523
     },
     {
       "group": "qa_middle",
@@ -10554,65 +10554,65 @@
     {
       "group": "analytics_all",
       "skill": "1С",
-      "diff": 0.0174,
-      "p": 0.114,
-      "q_bh": 0.152
+      "diff": 0.0173,
+      "p": 0.117,
+      "q_bh": 0.156
     },
     {
       "group": "analytics_all",
       "skill": "1С:ERP",
-      "diff": 0.0221,
+      "diff": 0.022,
       "p": 0.075,
-      "q_bh": 0.12
+      "q_bh": 0.115
     },
     {
       "group": "analytics_all",
       "skill": "A/B-тесты",
-      "diff": 0.0234,
+      "diff": 0.0233,
       "p": 0.0005,
-      "q_bh": 0.00286
+      "q_bh": 0.0025
     },
     {
       "group": "analytics_all",
       "skill": "Agile",
       "diff": 0.0027,
-      "p": 0.424,
-      "q_bh": 0.459
+      "p": 0.427,
+      "q_bh": 0.461
     },
     {
       "group": "analytics_all",
       "skill": "Airflow",
-      "diff": 0.015,
+      "diff": 0.0155,
       "p": 0.0005,
-      "q_bh": 0.00286
+      "q_bh": 0.0025
     },
     {
       "group": "analytics_all",
       "skill": "BPMN",
-      "diff": 0.0103,
-      "p": 0.233,
-      "q_bh": 0.301
+      "diff": 0.0102,
+      "p": 0.237,
+      "q_bh": 0.306
     },
     {
       "group": "analytics_all",
       "skill": "ClickHouse",
-      "diff": 0.024,
+      "diff": 0.0243,
       "p": 0.0005,
-      "q_bh": 0.00286
+      "q_bh": 0.0025
     },
     {
       "group": "analytics_all",
       "skill": "Confluence",
       "diff": -0.0013,
-      "p": 0.765,
-      "q_bh": 0.765
+      "p": 0.756,
+      "q_bh": 0.775
     },
     {
       "group": "analytics_all",
       "skill": "DataLens",
-      "diff": 0.0054,
-      "p": 0.111,
-      "q_bh": 0.152
+      "diff": 0.0053,
+      "p": 0.112,
+      "q_bh": 0.154
     },
     {
       "group": "analytics_all",
@@ -10625,35 +10625,35 @@
       "group": "analytics_all",
       "skill": "ELT",
       "diff": 0.0046,
-      "p": 0.00329,
-      "q_bh": 0.011
+      "p": 0.00345,
+      "q_bh": 0.0115
     },
     {
       "group": "analytics_all",
       "skill": "ERD",
       "diff": 0.0067,
-      "p": 0.0123,
-      "q_bh": 0.0328
+      "p": 0.0125,
+      "q_bh": 0.0334
     },
     {
       "group": "analytics_all",
       "skill": "ETL",
-      "diff": 0.002,
-      "p": 0.649,
-      "q_bh": 0.683
+      "diff": 0.0025,
+      "p": 0.579,
+      "q_bh": 0.609
     },
     {
       "group": "analytics_all",
       "skill": "Excel",
-      "diff": 0.0256,
+      "diff": 0.026,
       "p": 0.0005,
-      "q_bh": 0.00286
+      "q_bh": 0.0025
     },
     {
       "group": "analytics_all",
       "skill": "Git",
       "diff": 0.006,
-      "p": 0.0547,
+      "p": 0.0524,
       "q_bh": 0.0911
     },
     {
@@ -10668,26 +10668,26 @@
       "skill": "Greenplum",
       "diff": 0.0134,
       "p": 0.0005,
-      "q_bh": 0.00286
+      "q_bh": 0.0025
     },
     {
       "group": "analytics_all",
       "skill": "JSON",
       "diff": 0.0128,
-      "p": 0.311,
-      "q_bh": 0.377
+      "p": 0.319,
+      "q_bh": 0.387
     },
     {
       "group": "analytics_all",
       "skill": "Jira",
       "diff": -0.005,
-      "p": 0.42,
-      "q_bh": 0.459
+      "p": 0.411,
+      "q_bh": 0.457
     },
     {
       "group": "analytics_all",
       "skill": "Kafka",
-      "diff": 0.0271,
+      "diff": 0.0273,
       "p": 0.002,
       "q_bh": 0.00727
     },
@@ -10709,36 +10709,36 @@
       "group": "analytics_all",
       "skill": "NumPy",
       "diff": 0.0072,
-      "p": 0.0291,
-      "q_bh": 0.0614
+      "p": 0.0288,
+      "q_bh": 0.0606
     },
     {
       "group": "analytics_all",
       "skill": "Oracle",
-      "diff": -0.0022,
-      "p": 0.745,
-      "q_bh": 0.764
+      "diff": -0.0017,
+      "p": 0.834,
+      "q_bh": 0.834
     },
     {
       "group": "analytics_all",
       "skill": "PostgreSQL",
-      "diff": 0.0214,
-      "p": 0.081,
-      "q_bh": 0.12
+      "diff": 0.0222,
+      "p": 0.075,
+      "q_bh": 0.115
     },
     {
       "group": "analytics_all",
       "skill": "Power BI",
-      "diff": 0.0154,
-      "p": 0.08,
-      "q_bh": 0.12
+      "diff": 0.0152,
+      "p": 0.082,
+      "q_bh": 0.121
     },
     {
       "group": "analytics_all",
       "skill": "Python",
-      "diff": 0.0389,
-      "p": 0.001,
-      "q_bh": 0.005
+      "diff": 0.0393,
+      "p": 0.0005,
+      "q_bh": 0.0025
     },
     {
       "group": "analytics_all",
@@ -10757,37 +10757,37 @@
     {
       "group": "analytics_all",
       "skill": "SOAP",
-      "diff": -0.0087,
-      "p": 0.409,
-      "q_bh": 0.459
+      "diff": -0.0088,
+      "p": 0.405,
+      "q_bh": 0.457
     },
     {
       "group": "analytics_all",
       "skill": "SQL",
-      "diff": 0.0434,
-      "p": 0.036,
-      "q_bh": 0.0705
+      "diff": 0.0437,
+      "p": 0.033,
+      "q_bh": 0.066
     },
     {
       "group": "analytics_all",
       "skill": "Scrum",
       "diff": -0.0031,
-      "p": 0.276,
-      "q_bh": 0.345
+      "p": 0.272,
+      "q_bh": 0.34
     },
     {
       "group": "analytics_all",
       "skill": "Spark",
       "diff": 0.006,
-      "p": 0.0103,
-      "q_bh": 0.0295
+      "p": 0.0105,
+      "q_bh": 0.03
     },
     {
       "group": "analytics_all",
       "skill": "Superset",
-      "diff": 0.0148,
+      "diff": 0.0153,
       "p": 0.0005,
-      "q_bh": 0.00286
+      "q_bh": 0.0025
     },
     {
       "group": "analytics_all",
@@ -10799,219 +10799,219 @@
     {
       "group": "analytics_all",
       "skill": "Tableau",
-      "diff": 0.0121,
-      "p": 0.052,
-      "q_bh": 0.0904
+      "diff": 0.012,
+      "p": 0.055,
+      "q_bh": 0.0917
     },
     {
       "group": "analytics_all",
       "skill": "UML",
-      "diff": 0.0106,
-      "p": 0.375,
-      "q_bh": 0.441
+      "diff": 0.0105,
+      "p": 0.377,
+      "q_bh": 0.444
     },
     {
       "group": "analytics_all",
       "skill": "XML",
-      "diff": -0.0063,
-      "p": 0.106,
-      "q_bh": 0.151
+      "diff": -0.0064,
+      "p": 0.102,
+      "q_bh": 0.146
     },
     {
       "group": "analytics_all",
       "skill": "dbt",
       "diff": 0.0052,
-      "p": 0.00441,
-      "q_bh": 0.0136
+      "p": 0.00447,
+      "q_bh": 0.0138
     },
     {
       "group": "analytics_all",
       "skill": "pandas",
-      "diff": 0.0153,
+      "diff": 0.0156,
       "p": 0.0005,
-      "q_bh": 0.00286
+      "q_bh": 0.0025
     },
     {
       "group": "analytics_middle",
       "skill": "1С",
-      "diff": 0.0505,
+      "diff": 0.0502,
       "p": 0.001,
       "q_bh": 0.013
     },
     {
       "group": "analytics_middle",
       "skill": "1С:ERP",
-      "diff": 0.042,
+      "diff": 0.0418,
       "p": 0.299,
-      "q_bh": 0.486
+      "q_bh": 0.457
     },
     {
       "group": "analytics_middle",
       "skill": "A/B-тесты",
-      "diff": 0.03,
+      "diff": 0.0299,
       "p": 0.025,
       "q_bh": 0.0929
     },
     {
       "group": "analytics_middle",
       "skill": "Airflow",
-      "diff": 0.0219,
-      "p": 0.009,
-      "q_bh": 0.0468
+      "diff": 0.0245,
+      "p": 0.002,
+      "q_bh": 0.0173
     },
     {
       "group": "analytics_middle",
       "skill": "BPMN",
-      "diff": 0.0354,
-      "p": 0.427,
-      "q_bh": 0.529
+      "diff": 0.0352,
+      "p": 0.435,
+      "q_bh": 0.55
     },
     {
       "group": "analytics_middle",
       "skill": "ClickHouse",
-      "diff": 0.0368,
+      "diff": 0.0367,
       "p": 0.004,
-      "q_bh": 0.0347
+      "q_bh": 0.026
     },
     {
       "group": "analytics_middle",
       "skill": "Confluence",
-      "diff": 0.0026,
-      "p": 0.861,
-      "q_bh": 0.861
+      "diff": 0.0025,
+      "p": 0.867,
+      "q_bh": 0.867
     },
     {
       "group": "analytics_middle",
       "skill": "ETL",
-      "diff": -0.0157,
-      "p": 0.334,
-      "q_bh": 0.511
+      "diff": -0.0135,
+      "p": 0.444,
+      "q_bh": 0.55
     },
     {
       "group": "analytics_middle",
       "skill": "Excel",
-      "diff": 0.0118,
-      "p": 0.375,
-      "q_bh": 0.513
+      "diff": 0.0134,
+      "p": 0.284,
+      "q_bh": 0.457
     },
     {
       "group": "analytics_middle",
       "skill": "Greenplum",
-      "diff": 0.0329,
+      "diff": 0.0328,
       "p": 0.009,
       "q_bh": 0.0468
     },
     {
       "group": "analytics_middle",
       "skill": "JSON",
-      "diff": 0.0254,
+      "diff": 0.0252,
       "p": 0.25,
       "q_bh": 0.433
     },
     {
       "group": "analytics_middle",
       "skill": "Jira",
-      "diff": -0.0022,
-      "p": 0.821,
-      "q_bh": 0.853
+      "diff": -0.0027,
+      "p": 0.787,
+      "q_bh": 0.819
     },
     {
       "group": "analytics_middle",
       "skill": "Kafka",
-      "diff": 0.0422,
+      "diff": 0.0421,
       "p": 0.001,
       "q_bh": 0.013
     },
     {
       "group": "analytics_middle",
       "skill": "NumPy",
-      "diff": 0.0127,
-      "p": 0.092,
-      "q_bh": 0.217
+      "diff": 0.013,
+      "p": 0.08,
+      "q_bh": 0.189
     },
     {
       "group": "analytics_middle",
       "skill": "Oracle",
-      "diff": 0.0038,
-      "p": 0.734,
-      "q_bh": 0.823
+      "diff": 0.0064,
+      "p": 0.57,
+      "q_bh": 0.644
     },
     {
       "group": "analytics_middle",
       "skill": "PostgreSQL",
-      "diff": 0.0211,
-      "p": 0.0684,
-      "q_bh": 0.178
+      "diff": 0.0236,
+      "p": 0.0432,
+      "q_bh": 0.125
     },
     {
       "group": "analytics_middle",
       "skill": "Power BI",
-      "diff": 0.0274,
-      "p": 0.0381,
-      "q_bh": 0.124
+      "diff": 0.0269,
+      "p": 0.0411,
+      "q_bh": 0.125
     },
     {
       "group": "analytics_middle",
       "skill": "Python",
-      "diff": 0.0482,
-      "p": 0.372,
-      "q_bh": 0.513
+      "diff": 0.0487,
+      "p": 0.333,
+      "q_bh": 0.481
     },
     {
       "group": "analytics_middle",
       "skill": "REST",
-      "diff": 0.0403,
-      "p": 0.066,
-      "q_bh": 0.178
+      "diff": 0.0406,
+      "p": 0.062,
+      "q_bh": 0.161
     },
     {
       "group": "analytics_middle",
       "skill": "SOAP",
-      "diff": -0.0172,
-      "p": 0.216,
-      "q_bh": 0.432
+      "diff": -0.0173,
+      "p": 0.212,
+      "q_bh": 0.424
     },
     {
       "group": "analytics_middle",
       "skill": "SQL",
-      "diff": 0.0722,
-      "p": 0.128,
-      "q_bh": 0.277
+      "diff": 0.073,
+      "p": 0.099,
+      "q_bh": 0.215
     },
     {
       "group": "analytics_middle",
       "skill": "Scrum",
       "diff": -0.0088,
-      "p": 0.239,
+      "p": 0.237,
       "q_bh": 0.433
     },
     {
       "group": "analytics_middle",
       "skill": "Tableau",
-      "diff": 0.0037,
-      "p": 0.759,
-      "q_bh": 0.823
+      "diff": 0.0034,
+      "p": 0.782,
+      "q_bh": 0.819
     },
     {
       "group": "analytics_middle",
       "skill": "UML",
-      "diff": 0.0304,
-      "p": 0.487,
-      "q_bh": 0.576
+      "diff": 0.0302,
+      "p": 0.493,
+      "q_bh": 0.583
     },
     {
       "group": "analytics_middle",
       "skill": "XML",
       "diff": -0.0092,
-      "p": 0.428,
-      "q_bh": 0.529
+      "p": 0.423,
+      "q_bh": 0.55
     },
     {
       "group": "analytics_middle",
       "skill": "pandas",
-      "diff": 0.0255,
-      "p": 0.024,
-      "q_bh": 0.0929
+      "diff": 0.0254,
+      "p": 0.02,
+      "q_bh": 0.0867
     },
     {
       "group": "analytics_senior",
@@ -11290,8 +11290,8 @@
       "group": "backend_all",
       "skill": ".NET",
       "diff": 0.0014,
-      "p": 0.835,
-      "q_bh": 0.856
+      "p": 0.836,
+      "q_bh": 0.857
     },
     {
       "group": "backend_all",
@@ -11303,7 +11303,7 @@
     {
       "group": "backend_all",
       "skill": "CI/CD",
-      "diff": 0.0646,
+      "diff": 0.0647,
       "p": 0.0005,
       "q_bh": 0.00167
     },
@@ -11319,7 +11319,7 @@
       "skill": "DevOps",
       "diff": 0.0124,
       "p": 0.062,
-      "q_bh": 0.0954
+      "q_bh": 0.0948
     },
     {
       "group": "backend_all",
@@ -11345,21 +11345,21 @@
     {
       "group": "backend_all",
       "skill": "Git",
-      "diff": -0.0417,
+      "diff": -0.0416,
       "p": 0.023,
-      "q_bh": 0.0436
+      "q_bh": 0.0435
     },
     {
       "group": "backend_all",
       "skill": "GitLab",
       "diff": 0.0095,
       "p": 0.024,
-      "q_bh": 0.0436
+      "q_bh": 0.0435
     },
     {
       "group": "backend_all",
       "skill": "GitLab CI",
-      "diff": 0.017,
+      "diff": 0.0171,
       "p": 0.001,
       "q_bh": 0.0025
     },
@@ -11380,14 +11380,14 @@
     {
       "group": "backend_all",
       "skill": "HTTP",
-      "diff": 0.0097,
-      "p": 0.066,
-      "q_bh": 0.0978
+      "diff": 0.0098,
+      "p": 0.064,
+      "q_bh": 0.0948
     },
     {
       "group": "backend_all",
       "skill": "JWT",
-      "diff": 0.0085,
+      "diff": 0.0086,
       "p": 0.004,
       "q_bh": 0.00941
     },
@@ -11423,13 +11423,13 @@
       "group": "backend_all",
       "skill": "Linux",
       "diff": -0.0093,
-      "p": 0.405,
-      "q_bh": 0.45
+      "p": 0.408,
+      "q_bh": 0.453
     },
     {
       "group": "backend_all",
       "skill": "Microservices",
-      "diff": 0.0322,
+      "diff": 0.0321,
       "p": 0.097,
       "q_bh": 0.129
     },
@@ -11444,8 +11444,8 @@
       "group": "backend_all",
       "skill": "MySQL",
       "diff": -0.0137,
-      "p": 0.168,
-      "q_bh": 0.21
+      "p": 0.167,
+      "q_bh": 0.209
     },
     {
       "group": "backend_all",
@@ -11478,7 +11478,7 @@
     {
       "group": "backend_all",
       "skill": "Prometheus",
-      "diff": 0.0225,
+      "diff": 0.0224,
       "p": 0.0005,
       "q_bh": 0.00167
     },
@@ -11494,33 +11494,33 @@
       "skill": "REST",
       "diff": 0.0238,
       "p": 0.024,
-      "q_bh": 0.0436
+      "q_bh": 0.0435
     },
     {
       "group": "backend_all",
       "skill": "RabbitMQ",
       "diff": 0.0306,
-      "p": 0.026,
-      "q_bh": 0.0452
+      "p": 0.025,
+      "q_bh": 0.0435
     },
     {
       "group": "backend_all",
       "skill": "Redis",
-      "diff": 0.0333,
-      "p": 0.01,
-      "q_bh": 0.0222
+      "diff": 0.0334,
+      "p": 0.008,
+      "q_bh": 0.0178
     },
     {
       "group": "backend_all",
       "skill": "SOLID",
       "diff": 0.0117,
-      "p": 0.045,
-      "q_bh": 0.072
+      "p": 0.044,
+      "q_bh": 0.0704
     },
     {
       "group": "backend_all",
       "skill": "SQL",
-      "diff": -0.023,
+      "diff": -0.0229,
       "p": 0.229,
       "q_bh": 0.269
     },
@@ -11541,9 +11541,9 @@
     {
       "group": "backend_all",
       "skill": "Spring Boot",
-      "diff": 0.004,
-      "p": 0.585,
-      "q_bh": 0.616
+      "diff": 0.0041,
+      "p": 0.582,
+      "q_bh": 0.613
     },
     {
       "group": "backend_all",
@@ -11562,7 +11562,7 @@
     {
       "group": "backend_all",
       "skill": "ООП",
-      "diff": -0.0202,
+      "diff": -0.0201,
       "p": 0.076,
       "q_bh": 0.105
     },
@@ -11865,19 +11865,19 @@
       "skill": "ActiveMQ Artemis",
       "diff": 0.017,
       "p": 0.485,
-      "q_bh": 0.616
+      "q_bh": 0.617
     },
     {
       "group": "backend_middle",
       "skill": "C#",
       "diff": -0.0019,
       "p": 0.861,
-      "q_bh": 0.887
+      "q_bh": 0.883
     },
     {
       "group": "backend_middle",
       "skill": "CI/CD",
-      "diff": 0.0766,
+      "diff": 0.0769,
       "p": 0.0005,
       "q_bh": 0.005
     },
@@ -11893,12 +11893,12 @@
       "skill": "Django",
       "diff": -0.0261,
       "p": 0.499,
-      "q_bh": 0.616
+      "q_bh": 0.617
     },
     {
       "group": "backend_middle",
       "skill": "Docker",
-      "diff": 0.06,
+      "diff": 0.0602,
       "p": 0.005,
       "q_bh": 0.0182
     },
@@ -11912,23 +11912,23 @@
     {
       "group": "backend_middle",
       "skill": "Git",
-      "diff": -0.0495,
+      "diff": -0.0492,
       "p": 0.043,
-      "q_bh": 0.107
+      "q_bh": 0.101
     },
     {
       "group": "backend_middle",
       "skill": "GitLab",
       "diff": 0.0143,
-      "p": 0.025,
-      "q_bh": 0.0714
+      "p": 0.0253,
+      "q_bh": 0.0723
     },
     {
       "group": "backend_middle",
       "skill": "GitLab CI",
-      "diff": 0.0118,
-      "p": 0.091,
-      "q_bh": 0.173
+      "diff": 0.0122,
+      "p": 0.074,
+      "q_bh": 0.156
     },
     {
       "group": "backend_middle",
@@ -11940,7 +11940,7 @@
     {
       "group": "backend_middle",
       "skill": "Grafana",
-      "diff": 0.0368,
+      "diff": 0.0367,
       "p": 0.0005,
       "q_bh": 0.005
     },
@@ -11948,57 +11948,57 @@
       "group": "backend_middle",
       "skill": "Java",
       "diff": -0.0421,
-      "p": 0.293,
-      "q_bh": 0.404
+      "p": 0.294,
+      "q_bh": 0.406
     },
     {
       "group": "backend_middle",
       "skill": "Kafka",
-      "diff": 0.1147,
+      "diff": 0.1149,
       "p": 0.001,
       "q_bh": 0.005
     },
     {
       "group": "backend_middle",
       "skill": "Kotlin",
-      "diff": 0.0189,
+      "diff": 0.0187,
       "p": 0.023,
       "q_bh": 0.0708
     },
     {
       "group": "backend_middle",
       "skill": "Kubernetes",
-      "diff": 0.0838,
+      "diff": 0.0837,
       "p": 0.0005,
       "q_bh": 0.005
     },
     {
       "group": "backend_middle",
       "skill": "Linux",
-      "diff": -0.0176,
-      "p": 0.431,
-      "q_bh": 0.575
+      "diff": -0.0173,
+      "p": 0.437,
+      "q_bh": 0.583
     },
     {
       "group": "backend_middle",
       "skill": "Microservices",
-      "diff": 0.0334,
+      "diff": 0.0332,
       "p": 0.08,
-      "q_bh": 0.168
+      "q_bh": 0.16
     },
     {
       "group": "backend_middle",
       "skill": "MongoDB",
-      "diff": -0.0074,
-      "p": 0.624,
-      "q_bh": 0.713
+      "diff": -0.0075,
+      "p": 0.622,
+      "q_bh": 0.711
     },
     {
       "group": "backend_middle",
       "skill": "MySQL",
-      "diff": 0.0298,
+      "diff": 0.0297,
       "p": 0.087,
-      "q_bh": 0.173
+      "q_bh": 0.166
     },
     {
       "group": "backend_middle",
@@ -12010,7 +12010,7 @@
     {
       "group": "backend_middle",
       "skill": "OpenShift",
-      "diff": 0.0138,
+      "diff": 0.0137,
       "p": 0.761,
       "q_bh": 0.823
     },
@@ -12019,12 +12019,12 @@
       "skill": "PHP",
       "diff": -0.0058,
       "p": 0.598,
-      "q_bh": 0.704
+      "q_bh": 0.703
     },
     {
       "group": "backend_middle",
       "skill": "PostgreSQL",
-      "diff": 0.1287,
+      "diff": 0.1289,
       "p": 0.001,
       "q_bh": 0.005
     },
@@ -12038,7 +12038,7 @@
     {
       "group": "backend_middle",
       "skill": "Python",
-      "diff": 0.0201,
+      "diff": 0.02,
       "p": 0.248,
       "q_bh": 0.367
     },
@@ -12059,37 +12059,37 @@
     {
       "group": "backend_middle",
       "skill": "REST",
-      "diff": 0.028,
-      "p": 0.161,
-      "q_bh": 0.268
+      "diff": 0.0283,
+      "p": 0.153,
+      "q_bh": 0.255
     },
     {
       "group": "backend_middle",
       "skill": "RabbitMQ",
-      "diff": 0.0634,
+      "diff": 0.0637,
       "p": 0.019,
       "q_bh": 0.0633
     },
     {
       "group": "backend_middle",
       "skill": "Redis",
-      "diff": 0.0343,
-      "p": 0.049,
-      "q_bh": 0.113
+      "diff": 0.0347,
+      "p": 0.042,
+      "q_bh": 0.101
     },
     {
       "group": "backend_middle",
       "skill": "SOLID",
-      "diff": 0.017,
-      "p": 0.197,
-      "q_bh": 0.315
+      "diff": 0.0174,
+      "p": 0.188,
+      "q_bh": 0.301
     },
     {
       "group": "backend_middle",
       "skill": "SQL",
-      "diff": -0.019,
-      "p": 0.508,
-      "q_bh": 0.616
+      "diff": -0.0187,
+      "p": 0.509,
+      "q_bh": 0.617
     },
     {
       "group": "backend_middle",
@@ -12101,16 +12101,16 @@
     {
       "group": "backend_middle",
       "skill": "Spring",
-      "diff": -0.0483,
+      "diff": -0.0481,
       "p": 0.241,
       "q_bh": 0.367
     },
     {
       "group": "backend_middle",
       "skill": "Spring Boot",
-      "diff": 0.0015,
-      "p": 0.865,
-      "q_bh": 0.887
+      "diff": 0.0018,
+      "p": 0.86,
+      "q_bh": 0.883
     },
     {
       "group": "backend_middle",
@@ -12122,9 +12122,9 @@
     {
       "group": "backend_middle",
       "skill": "ООП",
-      "diff": -0.0258,
-      "p": 0.126,
-      "q_bh": 0.229
+      "diff": -0.0255,
+      "p": 0.127,
+      "q_bh": 0.231
     },
     {
       "group": "backend_senior",
@@ -14397,28 +14397,28 @@
     {
       "group": "fullstack_all",
       "skill": ".NET",
-      "diff": 0.0087,
-      "p": 0.57,
-      "q_bh": 0.652
+      "diff": 0.0086,
+      "p": 0.574,
+      "q_bh": 0.656
     },
     {
       "group": "fullstack_all",
       "skill": "Angular",
-      "diff": -0.0564,
+      "diff": -0.0567,
       "p": 0.023,
       "q_bh": 0.102
     },
     {
       "group": "fullstack_all",
       "skill": "C#",
-      "diff": 0.0047,
-      "p": 0.75,
-      "q_bh": 0.811
+      "diff": 0.0046,
+      "p": 0.755,
+      "q_bh": 0.816
     },
     {
       "group": "fullstack_all",
       "skill": "CI/CD",
-      "diff": 0.0564,
+      "diff": 0.056,
       "p": 0.027,
       "q_bh": 0.108
     },
@@ -14426,174 +14426,174 @@
       "group": "fullstack_all",
       "skill": "CSS",
       "diff": -0.047,
-      "p": 0.049,
-      "q_bh": 0.178
+      "p": 0.048,
+      "q_bh": 0.175
     },
     {
       "group": "fullstack_all",
       "skill": "Claude Code",
-      "diff": 0.0126,
-      "p": 0.00487,
-      "q_bh": 0.039
+      "diff": 0.0125,
+      "p": 0.00501,
+      "q_bh": 0.04
     },
     {
       "group": "fullstack_all",
       "skill": "DevOps",
-      "diff": 0.0106,
-      "p": 0.133,
-      "q_bh": 0.296
+      "diff": 0.0105,
+      "p": 0.14,
+      "q_bh": 0.311
     },
     {
       "group": "fullstack_all",
       "skill": "Django",
       "diff": -0.0076,
-      "p": 0.519,
-      "q_bh": 0.629
+      "p": 0.518,
+      "q_bh": 0.628
     },
     {
       "group": "fullstack_all",
       "skill": "Docker",
-      "diff": 0.0323,
-      "p": 0.206,
-      "q_bh": 0.375
+      "diff": 0.032,
+      "p": 0.213,
+      "q_bh": 0.37
     },
     {
       "group": "fullstack_all",
       "skill": "FastAPI",
-      "diff": 0.0218,
-      "p": 0.00435,
-      "q_bh": 0.039
+      "diff": 0.0217,
+      "p": 0.00451,
+      "q_bh": 0.04
     },
     {
       "group": "fullstack_all",
       "skill": "Git",
-      "diff": -0.0063,
-      "p": 0.802,
-      "q_bh": 0.844
+      "diff": -0.0062,
+      "p": 0.813,
+      "q_bh": 0.856
     },
     {
       "group": "fullstack_all",
       "skill": "GitLab",
-      "diff": 0.0079,
-      "p": 0.319,
-      "q_bh": 0.44
+      "diff": 0.0078,
+      "p": 0.327,
+      "q_bh": 0.451
     },
     {
       "group": "fullstack_all",
       "skill": "GitLab CI",
       "diff": 0.0078,
-      "p": 0.0842,
-      "q_bh": 0.225
+      "p": 0.0852,
+      "q_bh": 0.227
     },
     {
       "group": "fullstack_all",
       "skill": "Go",
-      "diff": 0.0089,
-      "p": 0.302,
-      "q_bh": 0.44
+      "diff": 0.0088,
+      "p": 0.307,
+      "q_bh": 0.438
     },
     {
       "group": "fullstack_all",
       "skill": "HTML",
       "diff": -0.0485,
       "p": 0.149,
-      "q_bh": 0.3
+      "q_bh": 0.314
     },
     {
       "group": "fullstack_all",
       "skill": "Java",
-      "diff": 0.0001,
-      "p": 0.993,
-      "q_bh": 0.993
+      "diff": 0.0,
+      "p": 0.999,
+      "q_bh": 0.999
     },
     {
       "group": "fullstack_all",
       "skill": "JavaScript",
-      "diff": -0.0971,
+      "diff": -0.0981,
       "p": 0.066,
-      "q_bh": 0.209
+      "q_bh": 0.211
     },
     {
       "group": "fullstack_all",
       "skill": "Kubernetes",
-      "diff": 0.0173,
-      "p": 0.11,
-      "q_bh": 0.26
+      "diff": 0.017,
+      "p": 0.115,
+      "q_bh": 0.27
     },
     {
       "group": "fullstack_all",
       "skill": "Laravel",
-      "diff": 0.0224,
-      "p": 0.308,
-      "q_bh": 0.44
+      "diff": 0.0226,
+      "p": 0.294,
+      "q_bh": 0.438
     },
     {
       "group": "fullstack_all",
       "skill": "Microservices",
-      "diff": -0.0147,
-      "p": 0.371,
-      "q_bh": 0.495
+      "diff": -0.0149,
+      "p": 0.367,
+      "q_bh": 0.489
     },
     {
       "group": "fullstack_all",
       "skill": "MongoDB",
-      "diff": -0.0226,
-      "p": 0.305,
-      "q_bh": 0.44
+      "diff": -0.023,
+      "p": 0.302,
+      "q_bh": 0.438
     },
     {
       "group": "fullstack_all",
       "skill": "MySQL",
-      "diff": -0.0331,
-      "p": 0.201,
-      "q_bh": 0.375
+      "diff": -0.0332,
+      "p": 0.206,
+      "q_bh": 0.37
     },
     {
       "group": "fullstack_all",
       "skill": "NestJS",
-      "diff": 0.008,
-      "p": 0.51,
-      "q_bh": 0.629
+      "diff": 0.0081,
+      "p": 0.513,
+      "q_bh": 0.628
     },
     {
       "group": "fullstack_all",
       "skill": "Next.js",
-      "diff": 0.0731,
+      "diff": 0.0742,
       "p": 0.0005,
       "q_bh": 0.00667
     },
     {
       "group": "fullstack_all",
       "skill": "Node.js",
-      "diff": -0.0042,
-      "p": 0.984,
-      "q_bh": 0.993
+      "diff": -0.0036,
+      "p": 0.981,
+      "q_bh": 0.999
     },
     {
       "group": "fullstack_all",
       "skill": "Nuxt",
-      "diff": 0.0112,
-      "p": 0.15,
-      "q_bh": 0.3
+      "diff": 0.011,
+      "p": 0.157,
+      "q_bh": 0.314
     },
     {
       "group": "fullstack_all",
       "skill": "PHP",
-      "diff": -0.035,
-      "p": 0.068,
-      "q_bh": 0.209
+      "diff": -0.0348,
+      "p": 0.072,
+      "q_bh": 0.211
     },
     {
       "group": "fullstack_all",
       "skill": "PostgreSQL",
-      "diff": 0.0649,
-      "p": 0.09,
-      "q_bh": 0.225
+      "diff": 0.0644,
+      "p": 0.093,
+      "q_bh": 0.232
     },
     {
       "group": "fullstack_all",
       "skill": "Python",
-      "diff": 0.0622,
+      "diff": 0.0619,
       "p": 0.0005,
       "q_bh": 0.00667
     },
@@ -14601,316 +14601,316 @@
       "group": "fullstack_all",
       "skill": "RAG",
       "diff": 0.0085,
-      "p": 0.0136,
-      "q_bh": 0.0779
+      "p": 0.0138,
+      "q_bh": 0.0791
     },
     {
       "group": "fullstack_all",
       "skill": "REST",
-      "diff": 0.0088,
-      "p": 0.665,
-      "q_bh": 0.739
+      "diff": 0.0085,
+      "p": 0.675,
+      "q_bh": 0.75
     },
     {
       "group": "fullstack_all",
       "skill": "React",
-      "diff": 0.1168,
-      "p": 0.022,
-      "q_bh": 0.102
+      "diff": 0.1178,
+      "p": 0.018,
+      "q_bh": 0.09
     },
     {
       "group": "fullstack_all",
       "skill": "React Native",
-      "diff": 0.0103,
-      "p": 0.272,
-      "q_bh": 0.44
+      "diff": 0.0102,
+      "p": 0.278,
+      "q_bh": 0.438
     },
     {
       "group": "fullstack_all",
       "skill": "Redis",
-      "diff": 0.0137,
-      "p": 0.455,
-      "q_bh": 0.587
+      "diff": 0.014,
+      "p": 0.449,
+      "q_bh": 0.579
     },
     {
       "group": "fullstack_all",
       "skill": "SOLID",
-      "diff": 0.0175,
-      "p": 0.073,
-      "q_bh": 0.209
+      "diff": 0.0174,
+      "p": 0.074,
+      "q_bh": 0.211
     },
     {
       "group": "fullstack_all",
       "skill": "SQL",
-      "diff": -0.0108,
-      "p": 0.56,
-      "q_bh": 0.652
+      "diff": -0.0109,
+      "p": 0.561,
+      "q_bh": 0.656
     },
     {
       "group": "fullstack_all",
       "skill": "Tailwind CSS",
-      "diff": 0.0276,
+      "diff": 0.0281,
       "p": 0.0005,
       "q_bh": 0.00667
     },
     {
       "group": "fullstack_all",
       "skill": "TypeScript",
-      "diff": 0.0462,
-      "p": 0.296,
-      "q_bh": 0.44
+      "diff": 0.0476,
+      "p": 0.27,
+      "q_bh": 0.438
     },
     {
       "group": "fullstack_all",
       "skill": "Vite",
-      "diff": 0.0191,
+      "diff": 0.0193,
       "p": 0.006,
       "q_bh": 0.04
     },
     {
       "group": "fullstack_all",
       "skill": "Vue.js",
-      "diff": -0.0383,
-      "p": 0.216,
-      "q_bh": 0.376
+      "diff": -0.0389,
+      "p": 0.212,
+      "q_bh": 0.37
     },
     {
       "group": "fullstack_middle",
       "skill": ".NET",
-      "diff": 0.027,
-      "p": 0.377,
-      "q_bh": 0.732
+      "diff": 0.0267,
+      "p": 0.382,
+      "q_bh": 0.741
     },
     {
       "group": "fullstack_middle",
       "skill": "Angular",
-      "diff": -0.0515,
-      "p": 0.12,
-      "q_bh": 0.352
+      "diff": -0.0531,
+      "p": 0.109,
+      "q_bh": 0.346
     },
     {
       "group": "fullstack_middle",
       "skill": "C#",
-      "diff": 0.0071,
-      "p": 0.824,
-      "q_bh": 0.932
+      "diff": 0.0069,
+      "p": 0.83,
+      "q_bh": 0.937
     },
     {
       "group": "fullstack_middle",
       "skill": "CI/CD",
-      "diff": 0.1024,
+      "diff": 0.1014,
       "p": 0.002,
       "q_bh": 0.033
     },
     {
       "group": "fullstack_middle",
       "skill": "CSS",
-      "diff": -0.0058,
-      "p": 0.843,
-      "q_bh": 0.932
+      "diff": -0.0055,
+      "p": 0.852,
+      "q_bh": 0.937
     },
     {
       "group": "fullstack_middle",
       "skill": "Django",
-      "diff": -0.0357,
+      "diff": -0.0356,
       "p": 0.132,
-      "q_bh": 0.352
+      "q_bh": 0.346
     },
     {
       "group": "fullstack_middle",
       "skill": "Docker",
-      "diff": 0.0171,
-      "p": 0.619,
-      "q_bh": 0.932
+      "diff": 0.0157,
+      "p": 0.65,
+      "q_bh": 0.937
     },
     {
       "group": "fullstack_middle",
       "skill": "FastAPI",
-      "diff": 0.0134,
-      "p": 0.423,
-      "q_bh": 0.775
+      "diff": 0.0132,
+      "p": 0.428,
+      "q_bh": 0.785
     },
     {
       "group": "fullstack_middle",
       "skill": "Git",
-      "diff": 0.0947,
-      "p": 0.025,
-      "q_bh": 0.165
+      "diff": 0.0945,
+      "p": 0.023,
+      "q_bh": 0.152
     },
     {
       "group": "fullstack_middle",
       "skill": "HTML",
-      "diff": -0.0305,
-      "p": 0.667,
-      "q_bh": 0.932
+      "diff": -0.03,
+      "p": 0.668,
+      "q_bh": 0.937
     },
     {
       "group": "fullstack_middle",
       "skill": "Java",
-      "diff": -0.0085,
-      "p": 0.823,
-      "q_bh": 0.932
+      "diff": -0.0086,
+      "p": 0.82,
+      "q_bh": 0.937
     },
     {
       "group": "fullstack_middle",
       "skill": "JavaScript",
-      "diff": 0.0146,
-      "p": 0.72,
-      "q_bh": 0.932
+      "diff": 0.0109,
+      "p": 0.788,
+      "q_bh": 0.937
     },
     {
       "group": "fullstack_middle",
       "skill": "Kafka",
-      "diff": -0.0103,
-      "p": 0.654,
-      "q_bh": 0.932
+      "diff": -0.0108,
+      "p": 0.627,
+      "q_bh": 0.937
     },
     {
       "group": "fullstack_middle",
       "skill": "Kubernetes",
-      "diff": 0.0066,
-      "p": 0.752,
-      "q_bh": 0.932
+      "diff": 0.0059,
+      "p": 0.778,
+      "q_bh": 0.937
     },
     {
       "group": "fullstack_middle",
       "skill": "Laravel",
-      "diff": 0.0462,
-      "p": 0.523,
-      "q_bh": 0.863
+      "diff": 0.0469,
+      "p": 0.506,
+      "q_bh": 0.878
     },
     {
       "group": "fullstack_middle",
       "skill": "Linux",
       "diff": -0.052,
-      "p": 0.012,
-      "q_bh": 0.0992
+      "p": 0.0116,
+      "q_bh": 0.0958
     },
     {
       "group": "fullstack_middle",
       "skill": "Microservices",
-      "diff": 0.0289,
-      "p": 0.31,
-      "q_bh": 0.639
+      "diff": 0.0284,
+      "p": 0.315,
+      "q_bh": 0.65
     },
     {
       "group": "fullstack_middle",
       "skill": "MongoDB",
-      "diff": 0.0208,
-      "p": 0.481,
-      "q_bh": 0.835
+      "diff": 0.0189,
+      "p": 0.532,
+      "q_bh": 0.878
     },
     {
       "group": "fullstack_middle",
       "skill": "MySQL",
-      "diff": 0.0012,
-      "p": 0.964,
-      "q_bh": 0.989
+      "diff": 0.0007,
+      "p": 0.981,
+      "q_bh": 0.981
     },
     {
       "group": "fullstack_middle",
       "skill": "NestJS",
-      "diff": 0.0239,
-      "p": 0.134,
-      "q_bh": 0.352
+      "diff": 0.0232,
+      "p": 0.145,
+      "q_bh": 0.346
     },
     {
       "group": "fullstack_middle",
       "skill": "Next.js",
-      "diff": 0.0889,
+      "diff": 0.0948,
       "p": 0.0005,
       "q_bh": 0.0165
     },
     {
       "group": "fullstack_middle",
       "skill": "Node.js",
-      "diff": -0.045,
+      "diff": -0.0438,
       "p": 0.268,
       "q_bh": 0.59
     },
     {
       "group": "fullstack_middle",
       "skill": "PHP",
-      "diff": -0.0042,
-      "p": 0.989,
-      "q_bh": 0.989
+      "diff": -0.0033,
+      "p": 0.976,
+      "q_bh": 0.981
     },
     {
       "group": "fullstack_middle",
       "skill": "PostgreSQL",
-      "diff": 0.1111,
-      "p": 0.096,
-      "q_bh": 0.352
+      "diff": 0.1085,
+      "p": 0.106,
+      "q_bh": 0.346
     },
     {
       "group": "fullstack_middle",
       "skill": "Python",
-      "diff": 0.0448,
-      "p": 0.139,
-      "q_bh": 0.352
+      "diff": 0.0443,
+      "p": 0.142,
+      "q_bh": 0.346
     },
     {
       "group": "fullstack_middle",
       "skill": "REST",
-      "diff": 0.0577,
-      "p": 0.138,
-      "q_bh": 0.352
+      "diff": 0.0568,
+      "p": 0.147,
+      "q_bh": 0.346
     },
     {
       "group": "fullstack_middle",
       "skill": "RabbitMQ",
-      "diff": -0.0083,
-      "p": 0.768,
-      "q_bh": 0.932
+      "diff": -0.0088,
+      "p": 0.756,
+      "q_bh": 0.937
     },
     {
       "group": "fullstack_middle",
       "skill": "React",
-      "diff": 0.1061,
-      "p": 0.08,
-      "q_bh": 0.352
+      "diff": 0.1087,
+      "p": 0.069,
+      "q_bh": 0.346
     },
     {
       "group": "fullstack_middle",
       "skill": "Redis",
-      "diff": 0.0139,
-      "p": 0.847,
-      "q_bh": 0.932
+      "diff": 0.014,
+      "p": 0.845,
+      "q_bh": 0.937
     },
     {
       "group": "fullstack_middle",
       "skill": "SQL",
-      "diff": 0.0028,
-      "p": 0.922,
+      "diff": 0.0022,
+      "p": 0.939,
       "q_bh": 0.981
     },
     {
       "group": "fullstack_middle",
       "skill": "Tailwind CSS",
-      "diff": 0.0462,
-      "p": 0.007,
-      "q_bh": 0.077
+      "diff": 0.0469,
+      "p": 0.006,
+      "q_bh": 0.066
     },
     {
       "group": "fullstack_middle",
       "skill": "TypeScript",
-      "diff": 0.0883,
-      "p": 0.133,
-      "q_bh": 0.352
+      "diff": 0.0908,
+      "p": 0.106,
+      "q_bh": 0.346
     },
     {
       "group": "fullstack_middle",
       "skill": "Vue.js",
-      "diff": -0.0495,
-      "p": 0.15,
-      "q_bh": 0.355
+      "diff": -0.0528,
+      "p": 0.123,
+      "q_bh": 0.346
     },
     {
       "group": "it_all",
       "skill": "1С",
       "diff": 0.0067,
-      "p": 0.236,
-      "q_bh": 0.286
+      "p": 0.234,
+      "q_bh": 0.287
     },
     {
       "group": "it_all",
@@ -14922,7 +14922,7 @@
     {
       "group": "it_all",
       "skill": "C#",
-      "diff": -0.0096,
+      "diff": -0.0095,
       "p": 0.036,
       "q_bh": 0.06
     },
@@ -14936,7 +14936,7 @@
     {
       "group": "it_all",
       "skill": "CSS",
-      "diff": -0.0194,
+      "diff": -0.0193,
       "p": 0.02,
       "q_bh": 0.0364
     },
@@ -14950,16 +14950,16 @@
     {
       "group": "it_all",
       "skill": "DevOps",
-      "diff": 0.0018,
-      "p": 0.701,
-      "q_bh": 0.74
+      "diff": 0.0017,
+      "p": 0.702,
+      "q_bh": 0.742
     },
     {
       "group": "it_all",
       "skill": "Docker",
       "diff": 0.0148,
-      "p": 0.033,
-      "q_bh": 0.0574
+      "p": 0.034,
+      "q_bh": 0.0591
     },
     {
       "group": "it_all",
@@ -14978,16 +14978,16 @@
     {
       "group": "it_all",
       "skill": "GitLab CI",
-      "diff": 0.0094,
+      "diff": 0.0095,
       "p": 0.0005,
       "q_bh": 0.00133
     },
     {
       "group": "it_all",
       "skill": "Go",
-      "diff": 0.0044,
-      "p": 0.235,
-      "q_bh": 0.286
+      "diff": 0.0043,
+      "p": 0.237,
+      "q_bh": 0.287
     },
     {
       "group": "it_all",
@@ -15006,14 +15006,14 @@
     {
       "group": "it_all",
       "skill": "HTTP",
-      "diff": 0.0002,
-      "p": 0.915,
-      "q_bh": 0.915
+      "diff": 0.0003,
+      "p": 0.897,
+      "q_bh": 0.897
     },
     {
       "group": "it_all",
       "skill": "Java",
-      "diff": -0.025,
+      "diff": -0.0249,
       "p": 0.014,
       "q_bh": 0.0267
     },
@@ -15034,14 +15034,14 @@
     {
       "group": "it_all",
       "skill": "Kafka",
-      "diff": 0.0322,
+      "diff": 0.0323,
       "p": 0.0005,
       "q_bh": 0.00133
     },
     {
       "group": "it_all",
       "skill": "Kubernetes",
-      "diff": 0.026,
+      "diff": 0.0259,
       "p": 0.0005,
       "q_bh": 0.00133
     },
@@ -15056,20 +15056,20 @@
       "group": "it_all",
       "skill": "Linux",
       "diff": 0.0029,
-      "p": 0.703,
-      "q_bh": 0.74
+      "p": 0.705,
+      "q_bh": 0.742
     },
     {
       "group": "it_all",
       "skill": "Microservices",
       "diff": 0.0093,
-      "p": 0.23,
-      "q_bh": 0.286
+      "p": 0.231,
+      "q_bh": 0.287
     },
     {
       "group": "it_all",
       "skill": "Next.js",
-      "diff": 0.0071,
+      "diff": 0.0072,
       "p": 0.001,
       "q_bh": 0.00235
     },
@@ -15077,8 +15077,8 @@
       "group": "it_all",
       "skill": "Node.js",
       "diff": -0.0054,
-      "p": 0.547,
-      "q_bh": 0.641
+      "p": 0.549,
+      "q_bh": 0.637
     },
     {
       "group": "it_all",
@@ -15097,7 +15097,7 @@
     {
       "group": "it_all",
       "skill": "Postman",
-      "diff": 0.0067,
+      "diff": 0.0068,
       "p": 0.0005,
       "q_bh": 0.00133
     },
@@ -15139,37 +15139,37 @@
     {
       "group": "it_all",
       "skill": "RabbitMQ",
-      "diff": 0.0065,
-      "p": 0.12,
-      "q_bh": 0.166
+      "diff": 0.0064,
+      "p": 0.122,
+      "q_bh": 0.168
     },
     {
       "group": "it_all",
       "skill": "React",
-      "diff": -0.0051,
-      "p": 0.724,
-      "q_bh": 0.743
+      "diff": -0.005,
+      "p": 0.726,
+      "q_bh": 0.745
     },
     {
       "group": "it_all",
       "skill": "Redis",
-      "diff": 0.0061,
-      "p": 0.156,
-      "q_bh": 0.208
+      "diff": 0.0062,
+      "p": 0.152,
+      "q_bh": 0.203
     },
     {
       "group": "it_all",
       "skill": "SQL",
-      "diff": 0.0075,
-      "p": 0.561,
-      "q_bh": 0.641
+      "diff": 0.0076,
+      "p": 0.557,
+      "q_bh": 0.637
     },
     {
       "group": "it_all",
       "skill": "TypeScript",
-      "diff": 0.0053,
-      "p": 0.695,
-      "q_bh": 0.74
+      "diff": 0.0054,
+      "p": 0.69,
+      "q_bh": 0.742
     },
     {
       "group": "it_all",
@@ -15188,9 +15188,9 @@
     {
       "group": "it_junior",
       "skill": "Agile",
-      "diff": 0.0117,
-      "p": 0.22,
-      "q_bh": 0.352
+      "diff": 0.0118,
+      "p": 0.212,
+      "q_bh": 0.339
     },
     {
       "group": "it_junior",
@@ -15202,42 +15202,42 @@
     {
       "group": "it_junior",
       "skill": "C#",
-      "diff": -0.0104,
-      "p": 0.473,
-      "q_bh": 0.578
+      "diff": -0.01,
+      "p": 0.479,
+      "q_bh": 0.581
     },
     {
       "group": "it_junior",
       "skill": "CI/CD",
       "diff": 0.0288,
-      "p": 0.017,
-      "q_bh": 0.0453
+      "p": 0.016,
+      "q_bh": 0.0427
     },
     {
       "group": "it_junior",
       "skill": "CSS",
-      "diff": -0.0012,
-      "p": 0.878,
-      "q_bh": 0.895
+      "diff": -0.0009,
+      "p": 0.909,
+      "q_bh": 0.909
     },
     {
       "group": "it_junior",
       "skill": "DevOps",
       "diff": 0.0079,
-      "p": 0.539,
-      "q_bh": 0.634
+      "p": 0.546,
+      "q_bh": 0.64
     },
     {
       "group": "it_junior",
       "skill": "Django",
-      "diff": 0.0012,
-      "p": 0.793,
-      "q_bh": 0.834
+      "diff": 0.0011,
+      "p": 0.808,
+      "q_bh": 0.851
     },
     {
       "group": "it_junior",
       "skill": "Docker",
-      "diff": 0.0314,
+      "diff": 0.0312,
       "p": 0.032,
       "q_bh": 0.08
     },
@@ -15258,70 +15258,70 @@
     {
       "group": "it_junior",
       "skill": "Git",
-      "diff": 0.0063,
-      "p": 0.727,
-      "q_bh": 0.786
+      "diff": 0.006,
+      "p": 0.74,
+      "q_bh": 0.8
     },
     {
       "group": "it_junior",
       "skill": "Go",
       "diff": 0.0049,
-      "p": 0.356,
-      "q_bh": 0.491
+      "p": 0.358,
+      "q_bh": 0.494
     },
     {
       "group": "it_junior",
       "skill": "HTML",
-      "diff": -0.0091,
-      "p": 0.477,
-      "q_bh": 0.578
+      "diff": -0.0092,
+      "p": 0.476,
+      "q_bh": 0.581
     },
     {
       "group": "it_junior",
       "skill": "HTTP",
-      "diff": 0.0038,
-      "p": 0.577,
-      "q_bh": 0.659
+      "diff": 0.004,
+      "p": 0.56,
+      "q_bh": 0.64
     },
     {
       "group": "it_junior",
       "skill": "Java",
-      "diff": -0.0132,
-      "p": 0.14,
-      "q_bh": 0.247
+      "diff": -0.0128,
+      "p": 0.155,
+      "q_bh": 0.269
     },
     {
       "group": "it_junior",
       "skill": "JavaScript",
-      "diff": -0.0543,
+      "diff": -0.054,
       "p": 0.0005,
       "q_bh": 0.0025
     },
     {
       "group": "it_junior",
       "skill": "Jira",
-      "diff": -0.001,
-      "p": 0.895,
-      "q_bh": 0.895
+      "diff": -0.0011,
+      "p": 0.882,
+      "q_bh": 0.905
     },
     {
       "group": "it_junior",
       "skill": "Kafka",
-      "diff": 0.0223,
+      "diff": 0.0222,
       "p": 0.005,
       "q_bh": 0.0167
     },
     {
       "group": "it_junior",
       "skill": "Linux",
-      "diff": -0.0296,
+      "diff": -0.0298,
       "p": 0.079,
-      "q_bh": 0.178
+      "q_bh": 0.168
     },
     {
       "group": "it_junior",
       "skill": "Microservices",
-      "diff": 0.017,
+      "diff": 0.0169,
       "p": 0.09,
       "q_bh": 0.18
     },
@@ -15335,28 +15335,28 @@
     {
       "group": "it_junior",
       "skill": "Node.js",
-      "diff": -0.0093,
+      "diff": -0.0094,
       "p": 0.355,
-      "q_bh": 0.491
+      "q_bh": 0.494
     },
     {
       "group": "it_junior",
       "skill": "PostgreSQL",
-      "diff": 0.0041,
-      "p": 0.638,
-      "q_bh": 0.709
+      "diff": 0.0039,
+      "p": 0.654,
+      "q_bh": 0.727
     },
     {
       "group": "it_junior",
       "skill": "Postman",
-      "diff": 0.0101,
-      "p": 0.085,
-      "q_bh": 0.179
+      "diff": 0.0105,
+      "p": 0.077,
+      "q_bh": 0.168
     },
     {
       "group": "it_junior",
       "skill": "Python",
-      "diff": 0.0567,
+      "diff": 0.0566,
       "p": 0.0005,
       "q_bh": 0.0025
     },
@@ -15370,23 +15370,23 @@
     {
       "group": "it_junior",
       "skill": "REST",
-      "diff": 0.0173,
-      "p": 0.255,
-      "q_bh": 0.392
+      "diff": 0.0175,
+      "p": 0.257,
+      "q_bh": 0.395
     },
     {
       "group": "it_junior",
       "skill": "React",
-      "diff": 0.009,
-      "p": 0.452,
-      "q_bh": 0.578
+      "diff": 0.0089,
+      "p": 0.454,
+      "q_bh": 0.581
     },
     {
       "group": "it_junior",
       "skill": "SQL",
-      "diff": 0.0323,
+      "diff": 0.0322,
       "p": 0.08,
-      "q_bh": 0.178
+      "q_bh": 0.168
     },
     {
       "group": "it_junior",
@@ -15398,28 +15398,28 @@
     {
       "group": "it_junior",
       "skill": "Scrum",
-      "diff": 0.0095,
-      "p": 0.197,
-      "q_bh": 0.328
+      "diff": 0.0094,
+      "p": 0.2,
+      "q_bh": 0.333
     },
     {
       "group": "it_junior",
       "skill": "Selenium",
-      "diff": 0.0109,
+      "diff": 0.0115,
       "p": 0.01,
       "q_bh": 0.0308
     },
     {
       "group": "it_junior",
       "skill": "Spring",
-      "diff": 0.0139,
+      "diff": 0.0138,
       "p": 0.141,
-      "q_bh": 0.247
+      "q_bh": 0.258
     },
     {
       "group": "it_junior",
       "skill": "Spring Boot",
-      "diff": 0.0134,
+      "diff": 0.0133,
       "p": 0.0005,
       "q_bh": 0.0025
     },
@@ -15428,7 +15428,7 @@
       "skill": "TypeScript",
       "diff": 0.0328,
       "p": 0.142,
-      "q_bh": 0.247
+      "q_bh": 0.258
     },
     {
       "group": "it_junior",
@@ -15441,8 +15441,8 @@
       "group": "it_junior",
       "skill": "Vue.js",
       "diff": -0.0048,
-      "p": 0.443,
-      "q_bh": 0.578
+      "p": 0.441,
+      "q_bh": 0.581
     },
     {
       "group": "it_junior",
@@ -15461,51 +15461,58 @@
     {
       "group": "it_junior",
       "skill": "ООП",
-      "diff": -0.0139,
-      "p": 0.3,
-      "q_bh": 0.444
+      "diff": -0.0137,
+      "p": 0.314,
+      "q_bh": 0.465
     },
     {
       "group": "it_middle",
       "skill": "1С",
-      "diff": 0.0183,
+      "diff": 0.0184,
       "p": 0.0005,
-      "q_bh": 0.0025
+      "q_bh": 0.00286
+    },
+    {
+      "group": "it_middle",
+      "skill": "Airflow",
+      "diff": 0.0083,
+      "p": 0.124,
+      "q_bh": 0.171
     },
     {
       "group": "it_middle",
       "skill": "C#",
-      "diff": -0.0052,
-      "p": 0.264,
-      "q_bh": 0.33
+      "diff": -0.0053,
+      "p": 0.263,
+      "q_bh": 0.328
     },
     {
       "group": "it_middle",
       "skill": "CI/CD",
       "diff": 0.0516,
       "p": 0.001,
-      "q_bh": 0.00364
+      "q_bh": 0.004
     },
     {
       "group": "it_middle",
       "skill": "CSS",
-      "diff": -0.0205,
+      "diff": -0.0204,
       "p": 0.009,
-      "q_bh": 0.0189
+      "q_bh": 0.02
     },
     {
       "group": "it_middle",
       "skill": "ClickHouse",
       "diff": 0.0155,
       "p": 0.001,
-      "q_bh": 0.00364
+      "q_bh": 0.004
     },
     {
       "group": "it_middle",
       "skill": "DevOps",
-      "diff": -0.0026,
-      "p": 0.753,
-      "q_bh": 0.793
+      "diff": -0.0027,
+      "p": 0.744,
+      "q_bh": 0.783
     },
     {
       "group": "it_middle",
@@ -15517,42 +15524,42 @@
     {
       "group": "it_middle",
       "skill": "FastAPI",
-      "diff": 0.0288,
+      "diff": 0.0287,
       "p": 0.0005,
-      "q_bh": 0.0025
+      "q_bh": 0.00286
     },
     {
       "group": "it_middle",
       "skill": "Git",
-      "diff": -0.0322,
+      "diff": -0.0321,
       "p": 0.034,
-      "q_bh": 0.056
+      "q_bh": 0.0583
     },
     {
       "group": "it_middle",
       "skill": "Go",
       "diff": -0.0128,
       "p": 0.014,
-      "q_bh": 0.0255
+      "q_bh": 0.0267
     },
     {
       "group": "it_middle",
       "skill": "Grafana",
       "diff": 0.0201,
       "p": 0.001,
-      "q_bh": 0.00364
+      "q_bh": 0.004
     },
     {
       "group": "it_middle",
       "skill": "Greenplum",
       "diff": 0.0097,
       "p": 0.01,
-      "q_bh": 0.019
+      "q_bh": 0.0211
     },
     {
       "group": "it_middle",
       "skill": "HTML",
-      "diff": -0.0226,
+      "diff": -0.0225,
       "p": 0.002,
       "q_bh": 0.00533
     },
@@ -15560,20 +15567,20 @@
       "group": "it_middle",
       "skill": "Java",
       "diff": -0.0367,
-      "p": 0.139,
-      "q_bh": 0.185
+      "p": 0.137,
+      "q_bh": 0.183
     },
     {
       "group": "it_middle",
       "skill": "JavaScript",
       "diff": -0.0383,
       "p": 0.043,
-      "q_bh": 0.0662
+      "q_bh": 0.0688
     },
     {
       "group": "it_middle",
       "skill": "Jira",
-      "diff": -0.0053,
+      "diff": -0.0052,
       "p": 0.285,
       "q_bh": 0.345
     },
@@ -15582,82 +15589,75 @@
       "skill": "Kafka",
       "diff": 0.0528,
       "p": 0.0005,
-      "q_bh": 0.0025
+      "q_bh": 0.00286
     },
     {
       "group": "it_middle",
       "skill": "Kubernetes",
-      "diff": 0.0409,
+      "diff": 0.0408,
       "p": 0.0005,
-      "q_bh": 0.0025
-    },
-    {
-      "group": "it_middle",
-      "skill": "LangChain",
-      "diff": 0.009,
-      "p": 0.0005,
-      "q_bh": 0.0025
+      "q_bh": 0.00286
     },
     {
       "group": "it_middle",
       "skill": "Linux",
       "diff": 0.0011,
-      "p": 0.948,
-      "q_bh": 0.948
+      "p": 0.946,
+      "q_bh": 0.946
     },
     {
       "group": "it_middle",
       "skill": "Microservices",
-      "diff": 0.0111,
-      "p": 0.235,
-      "q_bh": 0.303
+      "diff": 0.011,
+      "p": 0.236,
+      "q_bh": 0.305
     },
     {
       "group": "it_middle",
       "skill": "MySQL",
-      "diff": -0.0013,
-      "p": 0.934,
-      "q_bh": 0.948
+      "diff": -0.0012,
+      "p": 0.936,
+      "q_bh": 0.946
     },
     {
       "group": "it_middle",
       "skill": "Next.js",
-      "diff": 0.0144,
-      "p": 0.004,
-      "q_bh": 0.00941
+      "diff": 0.0147,
+      "p": 0.002,
+      "q_bh": 0.00533
     },
     {
       "group": "it_middle",
       "skill": "PHP",
-      "diff": -0.0137,
-      "p": 0.078,
-      "q_bh": 0.111
+      "diff": -0.0136,
+      "p": 0.085,
+      "q_bh": 0.126
     },
     {
       "group": "it_middle",
       "skill": "Playwright",
       "diff": 0.0116,
       "p": 0.0005,
-      "q_bh": 0.0025
+      "q_bh": 0.00286
     },
     {
       "group": "it_middle",
       "skill": "PostgreSQL",
-      "diff": 0.0552,
+      "diff": 0.0553,
       "p": 0.0005,
-      "q_bh": 0.0025
+      "q_bh": 0.00286
     },
     {
       "group": "it_middle",
       "skill": "Postman",
       "diff": 0.0174,
       "p": 0.004,
-      "q_bh": 0.00941
+      "q_bh": 0.01
     },
     {
       "group": "it_middle",
       "skill": "Prometheus",
-      "diff": 0.0144,
+      "diff": 0.0143,
       "p": 0.002,
       "q_bh": 0.00533
     },
@@ -15666,70 +15666,70 @@
       "skill": "Python",
       "diff": 0.0298,
       "p": 0.035,
-      "q_bh": 0.056
+      "q_bh": 0.0583
     },
     {
       "group": "it_middle",
       "skill": "RAG",
-      "diff": 0.0137,
+      "diff": 0.0136,
       "p": 0.0005,
-      "q_bh": 0.0025
+      "q_bh": 0.00286
     },
     {
       "group": "it_middle",
       "skill": "REST",
-      "diff": 0.0331,
-      "p": 0.016,
-      "q_bh": 0.0278
+      "diff": 0.0333,
+      "p": 0.015,
+      "q_bh": 0.0273
     },
     {
       "group": "it_middle",
       "skill": "RabbitMQ",
       "diff": 0.0175,
-      "p": 0.119,
-      "q_bh": 0.164
+      "p": 0.121,
+      "q_bh": 0.171
     },
     {
       "group": "it_middle",
       "skill": "React",
-      "diff": -0.0067,
-      "p": 0.534,
-      "q_bh": 0.584
-    },
-    {
-      "group": "it_middle",
-      "skill": "Redis",
-      "diff": 0.005,
-      "p": 0.332,
-      "q_bh": 0.39
-    },
-    {
-      "group": "it_middle",
-      "skill": "SQL",
-      "diff": 0.0201,
-      "p": 0.341,
-      "q_bh": 0.39
-    },
-    {
-      "group": "it_middle",
-      "skill": "TypeScript",
-      "diff": 0.0093,
+      "diff": -0.0066,
       "p": 0.54,
       "q_bh": 0.584
     },
     {
       "group": "it_middle",
+      "skill": "Redis",
+      "diff": 0.0051,
+      "p": 0.317,
+      "q_bh": 0.373
+    },
+    {
+      "group": "it_middle",
+      "skill": "SQL",
+      "diff": 0.0203,
+      "p": 0.331,
+      "q_bh": 0.378
+    },
+    {
+      "group": "it_middle",
+      "skill": "TypeScript",
+      "diff": 0.0093,
+      "p": 0.535,
+      "q_bh": 0.584
+    },
+    {
+      "group": "it_middle",
       "skill": "Vite",
-      "diff": 0.0104,
+      "diff": 0.0103,
       "p": 0.005,
-      "q_bh": 0.0111
+      "q_bh": 0.0118
     },
     {
       "group": "it_middle",
       "skill": "gRPC",
       "diff": 0.01,
-      "p": 0.01,
-      "q_bh": 0.019
+      "p": 0.011,
+      "q_bh": 0.022
     },
     {
       "group": "it_middle",
@@ -15741,16 +15741,16 @@
     {
       "group": "it_middle",
       "skill": "ООП",
-      "diff": -0.0213,
-      "p": 0.055,
-      "q_bh": 0.0815
+      "diff": -0.0211,
+      "p": 0.06,
+      "q_bh": 0.0923
     },
     {
       "group": "it_senior",
       "skill": ".NET",
       "diff": -0.0029,
       "p": 0.695,
-      "q_bh": 0.784
+      "q_bh": 0.783
     },
     {
       "group": "it_senior",
@@ -15778,7 +15778,7 @@
       "skill": "Airflow",
       "diff": 0.0043,
       "p": 0.637,
-      "q_bh": 0.784
+      "q_bh": 0.783
     },
     {
       "group": "it_senior",
@@ -15813,7 +15813,7 @@
       "skill": "DevOps",
       "diff": -0.0042,
       "p": 0.69,
-      "q_bh": 0.784
+      "q_bh": 0.783
     },
     {
       "group": "it_senior",
@@ -15832,9 +15832,9 @@
     {
       "group": "it_senior",
       "skill": "Git",
-      "diff": -0.0289,
-      "p": 0.002,
-      "q_bh": 0.005
+      "diff": -0.0288,
+      "p": 0.003,
+      "q_bh": 0.0075
     },
     {
       "group": "it_senior",
@@ -15874,7 +15874,7 @@
     {
       "group": "it_senior",
       "skill": "JavaScript",
-      "diff": -0.0431,
+      "diff": -0.0432,
       "p": 0.024,
       "q_bh": 0.048
     },
@@ -15917,8 +15917,8 @@
       "group": "it_senior",
       "skill": "Node.js",
       "diff": -0.0072,
-      "p": 0.706,
-      "q_bh": 0.784
+      "p": 0.705,
+      "q_bh": 0.783
     },
     {
       "group": "it_senior",
@@ -15937,7 +15937,7 @@
     {
       "group": "it_senior",
       "skill": "PostgreSQL",
-      "diff": 0.0272,
+      "diff": 0.0273,
       "p": 0.0005,
       "q_bh": 0.00167
     },
@@ -15988,28 +15988,28 @@
       "skill": "React",
       "diff": -0.01,
       "p": 0.677,
-      "q_bh": 0.784
+      "q_bh": 0.783
     },
     {
       "group": "it_senior",
       "skill": "Redis",
       "diff": 0.011,
-      "p": 0.076,
+      "p": 0.074,
       "q_bh": 0.118
     },
     {
       "group": "it_senior",
       "skill": "SQL",
       "diff": 0.0019,
-      "p": 0.945,
-      "q_bh": 0.995
+      "p": 0.943,
+      "q_bh": 0.993
     },
     {
       "group": "it_senior",
       "skill": "TypeScript",
       "diff": 0.0002,
-      "p": 0.971,
-      "q_bh": 0.996
+      "p": 0.969,
+      "q_bh": 0.994
     },
     {
       "group": "it_senior",
@@ -16749,70 +16749,70 @@
     {
       "group": "qa_all",
       "skill": "Allure",
-      "diff": 0.0074,
-      "p": 0.284,
-      "q_bh": 0.344
+      "diff": 0.0073,
+      "p": 0.288,
+      "q_bh": 0.349
     },
     {
       "group": "qa_all",
       "skill": "Android",
-      "diff": 0.0035,
-      "p": 0.676,
-      "q_bh": 0.676
+      "diff": 0.0034,
+      "p": 0.678,
+      "q_bh": 0.678
     },
     {
       "group": "qa_all",
       "skill": "Bash",
       "diff": 0.007,
-      "p": 0.0422,
-      "q_bh": 0.121
+      "p": 0.0427,
+      "q_bh": 0.122
     },
     {
       "group": "qa_all",
       "skill": "C#",
-      "diff": 0.0067,
-      "p": 0.213,
-      "q_bh": 0.293
+      "diff": 0.0068,
+      "p": 0.206,
+      "q_bh": 0.283
     },
     {
       "group": "qa_all",
       "skill": "CI/CD",
       "diff": 0.0138,
-      "p": 0.0562,
-      "q_bh": 0.15
+      "p": 0.0575,
+      "q_bh": 0.153
     },
     {
       "group": "qa_all",
       "skill": "Confluence",
       "diff": 0.0068,
-      "p": 0.0679,
-      "q_bh": 0.152
+      "p": 0.0691,
+      "q_bh": 0.154
     },
     {
       "group": "qa_all",
       "skill": "DevTools",
       "diff": 0.0107,
-      "p": 0.00332,
-      "q_bh": 0.0266
+      "p": 0.00337,
+      "q_bh": 0.027
     },
     {
       "group": "qa_all",
       "skill": "Docker",
-      "diff": 0.0095,
-      "p": 0.547,
-      "q_bh": 0.576
+      "diff": 0.0094,
+      "p": 0.552,
+      "q_bh": 0.581
     },
     {
       "group": "qa_all",
       "skill": "Git",
-      "diff": 0.0136,
-      "p": 0.0971,
-      "q_bh": 0.162
+      "diff": 0.0135,
+      "p": 0.1,
+      "q_bh": 0.167
     },
     {
       "group": "qa_all",
       "skill": "GitLab CI",
-      "diff": 0.0085,
+      "diff": 0.0084,
       "p": 0.022,
       "q_bh": 0.0733
     },
@@ -16820,64 +16820,64 @@
       "group": "qa_all",
       "skill": "Go",
       "diff": 0.0098,
-      "p": 0.0085,
-      "q_bh": 0.0442
+      "p": 0.00859,
+      "q_bh": 0.0429
     },
     {
       "group": "qa_all",
       "skill": "Grafana",
       "diff": 0.0071,
-      "p": 0.0135,
-      "q_bh": 0.054
+      "p": 0.0137,
+      "q_bh": 0.0548
     },
     {
       "group": "qa_all",
       "skill": "HTTP",
-      "diff": 0.0067,
-      "p": 0.186,
-      "q_bh": 0.267
+      "diff": 0.0068,
+      "p": 0.182,
+      "q_bh": 0.27
     },
     {
       "group": "qa_all",
       "skill": "JSON",
       "diff": 0.0167,
-      "p": 0.063,
-      "q_bh": 0.152
+      "p": 0.066,
+      "q_bh": 0.154
     },
     {
       "group": "qa_all",
       "skill": "Java",
-      "diff": 0.0152,
-      "p": 0.388,
-      "q_bh": 0.443
+      "diff": 0.0153,
+      "p": 0.378,
+      "q_bh": 0.432
     },
     {
       "group": "qa_all",
       "skill": "JavaScript",
-      "diff": -0.006,
-      "p": 0.265,
-      "q_bh": 0.334
+      "diff": -0.0059,
+      "p": 0.268,
+      "q_bh": 0.335
     },
     {
       "group": "qa_all",
       "skill": "Jenkins",
       "diff": 0.0055,
-      "p": 0.306,
-      "q_bh": 0.36
+      "p": 0.311,
+      "q_bh": 0.366
     },
     {
       "group": "qa_all",
       "skill": "Jira",
       "diff": 0.0156,
-      "p": 0.0101,
-      "q_bh": 0.0447
+      "p": 0.0103,
+      "q_bh": 0.0459
     },
     {
       "group": "qa_all",
       "skill": "Kafka",
-      "diff": 0.03,
-      "p": 0.096,
-      "q_bh": 0.162
+      "diff": 0.0299,
+      "p": 0.098,
+      "q_bh": 0.167
     },
     {
       "group": "qa_all",
@@ -16889,44 +16889,44 @@
     {
       "group": "qa_all",
       "skill": "Kibana",
-      "diff": 0.0051,
-      "p": 0.0721,
-      "q_bh": 0.152
+      "diff": 0.005,
+      "p": 0.0733,
+      "q_bh": 0.154
     },
     {
       "group": "qa_all",
       "skill": "Kubernetes",
       "diff": -0.0033,
-      "p": 0.508,
-      "q_bh": 0.56
+      "p": 0.501,
+      "q_bh": 0.556
     },
     {
       "group": "qa_all",
       "skill": "Linux",
-      "diff": 0.0253,
-      "p": 0.072,
-      "q_bh": 0.152
+      "diff": 0.0252,
+      "p": 0.073,
+      "q_bh": 0.154
     },
     {
       "group": "qa_all",
       "skill": "Microservices",
-      "diff": 0.007,
-      "p": 0.105,
-      "q_bh": 0.168
+      "diff": 0.0069,
+      "p": 0.108,
+      "q_bh": 0.173
     },
     {
       "group": "qa_all",
       "skill": "Playwright",
-      "diff": 0.0352,
+      "diff": 0.0353,
       "p": 0.0005,
       "q_bh": 0.00667
     },
     {
       "group": "qa_all",
       "skill": "PostgreSQL",
-      "diff": 0.02,
-      "p": 0.092,
-      "q_bh": 0.162
+      "diff": 0.0199,
+      "p": 0.094,
+      "q_bh": 0.167
     },
     {
       "group": "qa_all",
@@ -16938,7 +16938,7 @@
     {
       "group": "qa_all",
       "skill": "Python",
-      "diff": 0.0372,
+      "diff": 0.0371,
       "p": 0.134,
       "q_bh": 0.206
     },
@@ -16953,8 +16953,8 @@
       "group": "qa_all",
       "skill": "RabbitMQ",
       "diff": 0.0096,
-      "p": 0.00535,
-      "q_bh": 0.0357
+      "p": 0.00549,
+      "q_bh": 0.0366
     },
     {
       "group": "qa_all",
@@ -16967,22 +16967,22 @@
       "group": "qa_all",
       "skill": "SOAP",
       "diff": 0.0082,
-      "p": 0.0851,
-      "q_bh": 0.162
+      "p": 0.0865,
+      "q_bh": 0.165
     },
     {
       "group": "qa_all",
       "skill": "SQL",
-      "diff": 0.0521,
+      "diff": 0.052,
       "p": 0.038,
       "q_bh": 0.117
     },
     {
       "group": "qa_all",
       "skill": "Selenium",
-      "diff": -0.005,
-      "p": 0.518,
-      "q_bh": 0.56
+      "diff": -0.0048,
+      "p": 0.534,
+      "q_bh": 0.577
     },
     {
       "group": "qa_all",
@@ -16994,37 +16994,37 @@
     {
       "group": "qa_all",
       "skill": "TestNG",
-      "diff": 0.0084,
-      "p": 0.00885,
-      "q_bh": 0.0442
+      "diff": 0.0085,
+      "p": 0.00851,
+      "q_bh": 0.0429
     },
     {
       "group": "qa_all",
       "skill": "TypeScript",
       "diff": 0.0146,
       "p": 0.083,
-      "q_bh": 0.162
+      "q_bh": 0.165
     },
     {
       "group": "qa_all",
       "skill": "gRPC",
       "diff": 0.0061,
-      "p": 0.187,
-      "q_bh": 0.267
+      "p": 0.193,
+      "q_bh": 0.276
     },
     {
       "group": "qa_all",
       "skill": "iOS",
       "diff": 0.0045,
-      "p": 0.584,
-      "q_bh": 0.599
+      "p": 0.588,
+      "q_bh": 0.603
     },
     {
       "group": "qa_all",
       "skill": "pytest",
-      "diff": 0.0169,
-      "p": 0.267,
-      "q_bh": 0.334
+      "diff": 0.017,
+      "p": 0.258,
+      "q_bh": 0.333
     },
     {
       "group": "qa_middle",
@@ -17870,8 +17870,8 @@
   "grades": {
     "panel_channels": 39,
     "channels": 58,
-    "panel_posts": 80926,
-    "all_posts": 89843,
+    "panel_posts": 80937,
+    "all_posts": 89860,
     "years": [
       {
         "year": 2022,
@@ -17881,7 +17881,7 @@
       {
         "year": 2022,
         "key": "middle",
-        "share": 0.3843
+        "share": 0.3844
       },
       {
         "year": 2022,
@@ -17936,34 +17936,34 @@
       {
         "year": 2026,
         "key": "junior",
-        "share": 0.1959
+        "share": 0.1957
       },
       {
         "year": 2026,
         "key": "middle",
-        "share": 0.2793
+        "share": 0.28
       },
       {
         "year": 2026,
         "key": "senior",
-        "share": 0.5247
+        "share": 0.5243
       }
     ],
     "changes": [
       {
         "key": "junior",
-        "diff": -0.0013,
-        "q_bh": 0.907
+        "diff": -0.0015,
+        "q_bh": 0.902
       },
       {
         "key": "middle",
-        "diff": -0.105,
-        "q_bh": 0.0465
+        "diff": -0.1044,
+        "q_bh": 0.0495
       },
       {
         "key": "senior",
-        "diff": 0.1063,
-        "q_bh": 0.015
+        "diff": 0.1059,
+        "q_bh": 0.018
       }
     ]
   },
@@ -17990,15 +17990,15 @@
     },
     {
       "year": 2026,
-      "graded": 15395,
-      "total": 22377
+      "graded": 15412,
+      "total": 22407
     }
   ],
   "directions": {
     "panel_channels": 39,
     "channels": 58,
-    "panel_posts": 124325,
-    "all_posts": 139919,
+    "panel_posts": 124344,
+    "all_posts": 139949,
     "years": [
       {
         "year": 2022,
@@ -18068,12 +18068,12 @@
       {
         "year": 2023,
         "key": "analytics",
-        "share": 0.1137
+        "share": 0.1136
       },
       {
         "year": 2023,
         "key": "backend",
-        "share": 0.2469
+        "share": 0.247
       },
       {
         "year": 2023,
@@ -18158,7 +18158,7 @@
       {
         "year": 2024,
         "key": "frontend",
-        "share": 0.0785
+        "share": 0.0786
       },
       {
         "year": 2024,
@@ -18183,7 +18183,7 @@
       {
         "year": 2024,
         "key": "other",
-        "share": 0.0868
+        "share": 0.0869
       },
       {
         "year": 2024,
@@ -18263,12 +18263,12 @@
       {
         "year": 2026,
         "key": "analytics",
-        "share": 0.1147
+        "share": 0.1149
       },
       {
         "year": 2026,
         "key": "backend",
-        "share": 0.1769
+        "share": 0.1767
       },
       {
         "year": 2026,
@@ -18288,12 +18288,12 @@
       {
         "year": 2026,
         "key": "frontend",
-        "share": 0.0553
+        "share": 0.0549
       },
       {
         "year": 2026,
         "key": "fullstack",
-        "share": 0.0394
+        "share": 0.0399
       },
       {
         "year": 2026,
@@ -18313,12 +18313,12 @@
       {
         "year": 2026,
         "key": "other",
-        "share": 0.0961
+        "share": 0.096
       },
       {
         "year": 2026,
         "key": "qa",
-        "share": 0.0763
+        "share": 0.0765
       },
       {
         "year": 2026,
@@ -18329,18 +18329,18 @@
     "changes": [
       {
         "key": "analytics",
-        "diff": 0.0165,
-        "q_bh": 0.427
+        "diff": 0.0167,
+        "q_bh": 0.408
       },
       {
         "key": "backend",
-        "diff": -0.0859,
+        "diff": -0.0861,
         "q_bh": 0.00108
       },
       {
         "key": "dataeng",
         "diff": 0.0019,
-        "q_bh": 0.929
+        "q_bh": 0.936
       },
       {
         "key": "design",
@@ -18350,17 +18350,17 @@
       {
         "key": "devops",
         "diff": 0.0004,
-        "q_bh": 0.982
+        "q_bh": 0.985
       },
       {
         "key": "frontend",
-        "diff": -0.0424,
+        "diff": -0.0428,
         "q_bh": 0.00108
       },
       {
         "key": "fullstack",
-        "diff": 0.0008,
-        "q_bh": 0.982
+        "diff": 0.0013,
+        "q_bh": 0.985
       },
       {
         "key": "management",
@@ -18369,7 +18369,7 @@
       },
       {
         "key": "ml",
-        "diff": 0.0371,
+        "diff": 0.037,
         "q_bh": 0.00108
       },
       {
@@ -18379,13 +18379,13 @@
       },
       {
         "key": "other",
-        "diff": 0.015,
-        "q_bh": 0.478
+        "diff": 0.0148,
+        "q_bh": 0.487
       },
       {
         "key": "qa",
-        "diff": 0.0001,
-        "q_bh": 0.982
+        "diff": 0.0002,
+        "q_bh": 0.985
       },
       {
         "key": "security",
